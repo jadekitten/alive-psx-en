@@ -1,0 +1,124 @@
+@N 69-70
+From 1995 he served the previous Area A mayor, Hiroshi Sugawara, as secretary. Known as "Sugawara's treasurer," he supported Sugawara's long rule in public and in private. In 2000 he left that administration to run for the area council, and, perhaps thanks to his ample sources of money, had risen to deputy mayor by 2002.
+After the bombing of the International Conference Hall 17 years ago he was elected mayor of Area A in Sugawara's place. His political skill is highly regarded: he introduced the Five-Area Special Tax and helped to get the Security Monitoring System up and running in a short time.
+@N 71-72
+She made her debut 10 years ago, at 17. She shot to fame as the campaign girl of Emperor Trading, whose business was soaring as the Security Monitoring System was being strengthened. She then starred in one TV show and film after another, and has established herself not only as a model but as an actress.
+Valued for her frank character and cheerful image, she has been the campaign girl for government public relations for many years.
+@N 73-74
+The bomb that became famous when it was used to murder the five mayors 17 years ago. Even a very small amount can be expected to work over a wide area. Above all, it can be carried around without setting off today's explosives-monitoring codes.
+It is normally stored as three separate components. Combining them in the order of their initials, A, B and C, produces a powerful explosive force. That is also where the name comes from.
+It is normally used by the army or by the special forces of the police.
+@N 75-76
+Arrested as the murderer of the five mayors 17 years ago and executed seven months later.
+Nothing was found at the scene, and it was thought to be the perfect crime. But video from the Security Company's surveillance cameras clearly showed Yoko Onda planting explosives, and four days later she was arrested with exceptional speed.
+Onda claimed that she did it "to condemn political corruption." Partly because of a public campaign against so heartless an act of terrorism, she was sentenced to death only two months later.
+@N 77-78
+The site of the Electrical Center, which from 2000 collected high-tech devices as they were replaced at ever shorter intervals, and which was closed in 2003 to protect the environment.
+After it closed, homeless people who gathered there out of the wind and rain made it their home. In time they began to repair the high-tech junk that lay there and to sell it in front of the Center.
+With new high-tech models coming out one after another, products that could be upgraded disappeared, and consumers could not keep up with replacing them. Electric Town, which put together all sorts of parts from the Center and sold unofficial, high-spec machines, became a craze and flourished as an underground market for high-tech goods.
+@N 79-80
+Kuniaki Ota was chief professor of genetics at Area B's public university for 12 years. He ran for the area council in 2000 and won a seat at the early age of 30.
+After the bombing of the International Conference Hall 17 years ago, he was put in charge, in 2003, of the group studying the Security Monitoring System from a medical point of view.
+He explained on TV that the system was safe for body and mind, preached the new system's advantages and social reliability to the citizens, and became its walking advertisement.
+@N 81-82
+CLUB PINK is an exclusive, secret, members-only sex club that sells prostitution under such names as "Peeping Play," "Hidden Camera Play" and "Public Surveillance Play." It has been operating underground since 2017.
+Its owner is hidden in darkness, and its customers include big names from the worlds of politics and business.
+It has recently come to light that Su Mayja, in the news for her scandalous relationship with the late mayor of Area A, was registered here as a Special Girl.
+@N 83-84
+Well known in show business as the head of the major production company Polly's. Rumors about her never stop: that she was once a bureaucrat's mistress, or that she is really the daughter of a business tycoon.
+In 2000 she used her own powerful sources of funds to buy the General Welfare Hospital, and began to run it as its adviser. Since then she has gone on extending her influence in show business as the agency of the famous model Su Mayja.
+@N 85-88 | dolly
+#Shock! Man the Creator
+#Dolly, Sheep Cloned
+#From a Body Cell!
+In 1997, a sheep was created in a way unlike earlier mammal cloning, which used only fertilized and unfertilized eggs. The nucleus was removed from an unfertilized egg and replaced with that of a body cell from an adult animal. This cloned sheep was Dolly.
+The announcement caused a great sensation, not only among scientists but all over the world, and there were warnings on religious and human rights grounds about using the technique on people.
+But once animals could be cloned from body cells, livestock with guaranteed traits could be produced, and rare animals re-created. Because the uses went far beyond farming and industry, all kinds of creatures were cloned in many countries. At last rumors spread that one country was secretly cloning outstanding soldiers and bureaucrats.
+Alarmed, the advanced nations finally concluded a treaty on genetic engineering and human rights in 2003 that bans the cloning of human beings. Even so, secret research on humans is said to have gone on in various countries.
+!- How to Make a Cloned Sheep -
+(From a 2019 science textbook for 6th graders)
+Take mammary gland cells from a sheep and culture them. Transfer the nucleus into an egg cell with its nucleus removed, using electric fusion.
+%
+Starve the cells of nutrients for 5 days as they grow. This puts the mammary cells into their resting phase.
+Once at rest, they gain the power to become any kind of cell, like those of an early embryo.
+Keep a diary of how your cloned cells grow!
+@N 89-90
+Founded in Area A in 2005 as a museum of science in general. The Security Company, which had grown rapidly by installing the Security Monitoring System, built it as a gift to Area A.
+At first it was mainly used for citizens' social activities, with exhibits of the various devices connected with the Security Monitoring System and explanations of how it works, and it contributed greatly to strengthening the system further.
+; list strips  idx|text
+@L
+3|Unread Articles
+4|The Train Explosion
+5|Murder of Area A's Mayor
+6|Scandals
+7|People: Profiles
+8|Wanted: Atsuko Kawada
+9|Area A Information
+10|The Serial Mayor Murders
+11|Money Scandals
+12|The General Welfare Hospital Affair
+13|Clones
+14|MESSAGE
+15|MEMO
+16|NEWS
+17|Area A Mayor Hidetaka Sugita
+18|About Su Mayja
+19|About Yoko Onda
+20|About the ABC Bomb
+21|Area A: Electric Town
+22|CLUB PINK
+23|Sachiko Kishi: Personal Profile
+24|Clones
+25|Kuniaki Ota
+26|CLUB PINK, the Underground Sex Club
+27|About Sachiko Kishi
+28|What Is Cloning Technology?
+29|Mystery Train Blast! Mayor A Missing!
+30|Security Cameras Saw It All!
+31|Not Just the Mayor of Area A!
+32|Mayor A's Affair With Su Mayja Exposed!
+33|Area A Mayor's Body Identified!
+34|Mayor's Killer: The Real Atsuko Kawada!
+35|Killer Atsuko Kawada's Unknown Past!
+36|Train Explosive Was an ABC Bomb!
+37|Truck Burns Near Electric Town!
+38|Conference Hall Bombed! Five Mayors Lost!
+39|The Bomber Is a Woman! Camera Triumph!
+40|Only Now, a Statement! Motive: Corruption
+41|Yoko Onda Arrested! Terrorist Leader!
+42|Yoko Onda Sentenced to Death!
+43|Yoko Onda Executed at Last!
+44|Shoot-to-Kill Order on Atsuko Kawada!
+45|Same Killer?! Mayor B Found Slain!
+46|Central Ace Bank Accused of Laundering
+47|Mayors A and B: The Shady Link
+48|Mayor of Area C Found Dead, Naked!
+49|Lady Mayor's Secret Vice
+50|Pile of Bodies at the Welfare Hospital!
+51|Arrest Over Illegal Human Clone Tests!
+52|Undercover Assignment, Jan. 4, 2019
+53|On the Mayors' Bombing 17 Years Ago
+54|Mayor of Area D Found Dead in Museum!
+55|Is Your Neighbor Real? Clones by the Dozen!
+56|Dirty Money Around the Five Mayors!
+57|Mayor E Found Dead in a Public Toilet!
+58|Late Mayors' Money Scandal Exposed!
+59|Police Commissioner an Arms Dealer!
+60|Human Bodies for Sale! Kishi Vanishes!
+61|Police Commissioner Commits Suicide!
+62|Sachiko Kishi Arrested Amid Boy Clones!
+63|Security Monitoring System Collapses!
+64|Area A: The Museum
+; boxes  "Filed under" + category
+@B
+112|Murder of Area A's Mayor
+113|Scandals
+114|People: Profiles
+115|The Train Explosion
+116|Wanted: Atsuko Kawada
+117|Area A Information
+118|The Serial Mayor Murders
+119|Money Scandals
+120|The General Welfare Hospital Affair
+121|Clones
+122|Security Monitoring System Collapse

@@ -1,0 +1,24 @@
+ALIVE - English translation: hidden developer mode
+
+The makers left a test switch in the game. It lets you leave a film early
+and save the story so far as "Theater Mode".
+
+BUTTON CODE (pad 1)
+  Hold L1 + R2 + Start + Select from power-on until the opening film starts
+  (about 15-20 seconds; the text "A.D. 2003" appears). Then let go.
+  Nothing on the screen shows that it worked.
+
+GAMESHARK CODE (this English version, same for discs 1, 2 and 3)
+  800FB8CC 0001
+
+WHAT IT DOES
+  Press Select while a film is playing (not at the title screen):
+    1. The Theater Mode screen asks if you want to save.
+       YES writes a save to the memory card in slot 1. NO skips it.
+    2. "Please insert DISC 1" appears. Wait about two seconds, then insert
+       (or re-insert) disc 1. The title screen returns.
+    3. If you saved, the title screen now has a THEATER MODE button. It plays
+       your story back by itself. It can only be stopped with RESET.
+  Your place in the running game is lost, so save normally first.
+
+No other debug menu was found in the game.

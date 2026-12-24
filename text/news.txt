@@ -1,0 +1,241 @@
+; @FILE firstpage-lastpage | date | time      '#' = headline line, {..} = link word (highlighted), blank line = nothing, each line = paragraph, '=' line: no indent list
+@NEWSD1 5-6 | Jan. 7, 2020 | 19:50
+#Mystery Train Blast!
+#Area A Mayor Missing!
+At about 4:30 this afternoon, a municipal train exploded in the Area A special district of X-CITY. The state of the blast makes a mechanical fault unlikely. Suspecting that someone planted explosives, the police are doing all they can to find the cause.
+Among the 462 passengers was Area A mayor {Hidetaka Sugita} (56), due to attend tomorrow's Five-Area Security Summit. His whereabouts are still unconfirmed.
+Traffic is jammed all over the area and public transport is in chaos.
+@NEWSD1 7-8 | Jan. 7, 2020 | 20:00
+#Cameras Saw It All!
+#Mayor of A Shot Dead!
+#Suspect: Atsuko Kawada
+A body believed to be missing Area A mayor Hidetaka Sugita (56) was found a short while ago on surveillance video from Room 1208 of the Hotel Listel. The camera recorded in vivid detail even the moment the victim was shot. The police have put out an emergency warrant for the woman who fired, Atsuko Kawada (20), and have thrown a cordon around the hotel. Top model Su Mayja, who happened to be staying there, said: "I was shocked. I had never met the mayor, but to think such a thing was going on in the same hotel... As a citizen, I'm outraged."
+@NEWSD1 9-11 | Jan. 7, 2020 | 20:02
+#Not Just Mayor A!
+#All 5 Mayors Missing!
+#17-Year-Old Nightmare?!
+The police announced that, like Area A mayor Hidetaka Sugita, who vanished in the train blast and is believed murdered, the mayors of the other four areas that make up X-CITY are all missing too.
+Those believed missing are:
+=Area B: Mr. Kuniaki Ota (49)
+=Area C: Ms. Chizuko Chono (48)
+=Area D: Mr. Daiichi Dojima (50)
+=Area E: Mr. Etsushi Ejima (47)
+This came to light when the area offices, learning that the mayor of Area A was missing, reported to the police that they too had lost contact with their mayors.
+All of them were staying in Area A to attend the security summit due to be held here tomorrow.
+Seventeen years ago, on the same January 7, the day of a security summit in Area A, the International Conference Hall was bombed and all five mayors were killed. Wary that an organized group is trying to re-create that case, the police are putting all their efforts into the search for the mayors.
+@NEWSD1 12-14 | Jan. 7, 2020 | 20:30
+#Mayor A's Affair With
+#Su Mayja Exposed!
+#Money Scandal Next?!
+Our investigation has found that top model {Su Mayja}, in the news for happening to be at the Hotel Listel when Area A mayor Hidetaka Sugita was murdered there, had in fact spent a passionate night with him the evening before.
+Su Mayja's road to stardom began when she was picked for Area A's public works commercials. It is thought that she became the mayor's mistress in return for his pulling strings to get her the job.
+Her agency, the major production company Polly's, is also rumored to have taken large illegal loans from construction and finance companies, and suspicion is growing that Mayor Sugita was somehow involved in this money scandal.
+Su Mayja, who was to shoot an advertisement for a certain construction company today, canceled without explanation and has not been heard from since.
+@NEWSD1 15-16 | Jan. 7, 2020 | 20:33
+#Mayor's Body Identified!
+#Killer Atsuko Kawada
+#on Wanted List!
+Police examined the remains today and confirmed that the gunshot victim filmed by the Hotel Listel's security camera is indeed the missing Area A mayor, Hidetaka Sugita.
+His killer, Atsuko Kawada (20), fought a gun battle with police in the hotel and escaped into the city. She is wanted and being hunted.
+@NEWSD2 6-7 | Jan. 7, 2020 | 21:30
+#Train Bomb Was an ABC!
+#Same as 17 Years Ago!
+The train blast that set off the murder of Mayor A was caused by an {ABC bomb}, it has been learned. It matches the bomb used by the late {Yoko Onda}, who murdered the five mayors 17 years ago, and many believe the culprit deliberately used the same explosive.
+With rumors of a money scandal around the murdered mayor, Hidetaka Sugita, the crime appears to be modeled on the one committed 17 years ago "to condemn political corruption," and there are fears for the four mayors still missing.
+The police are looking into links between the ABC bomb and the fugitive Atsuko Kawada.
+To contain the case and keep residents safe, the police have declared martial law and are calling on citizens to stay in their homes.
+@NEWSD2 8-10 | Jan. 7, 2020 | 21:15
+#Mayor's Killer: The Real
+#Atsuko Kawada!
+Atsuko Kawada, on the run for the murder of Mayor A, grew up in the Area E orphanage, it has emerged. The news has shaken Area E's welfare workers. On January 11, 2003, the director, Mother Ryoko, found her sitting alone on a swing at the orphanage and took her in. She lived there until she was 18, then became a trainee at the Area E Police Center and was due to graduate this spring.
+Mother Ryoko, director of the orphanage: "Atsuko was such a quiet child when she was here. I can't believe she could do such a thing. There must be a reason. One she can't tell anybody..."
+Mr. Kataoka, instructor at the Area E Police Center: "In mental strength, stamina and athletic ability Atsuko Kawada was top class. But her background and serious nature sometimes worked against her. There was minor friction in class, and our counselor had cautioned me about it. Still, I never imagined this... The Center is taking this incident very gravely."
+@NEWSD2 11-13 | Jan. 7, 2020 | 21:15
+#Killer Atsuko Kawada's
+#Unknown Past!
+#Front-Line Reporters Talk
+=A: This Atsuko Kawada who killed Mayor A was a criminal waiting to happen, if you ask me.
+=B: Left at an orphanage as a small child, she must have grown up twisted. But it seems both her parents were criminals too.
+=C: The father staged car accidents for the money and the mother was a marriage swindler, I hear.
+=B: The daughter of a famous marriage swindler, eh? Well, her looks aren't bad.
+=A: But that blank face when she pulled the trigger... It gives me chills.
+=C: A psychiatrist at the Police Center, where she was training, said that she was normally a model student, but now and then you could glimpse a hatred of society. They were debating whether to let her graduate.
+=B: Revenge for being an orphan... Imagine somebody like that in the police. And she knows how to use a gun...
+=A: The nerve of these underprivileged types, wanting to serve public safety.
+=C: From now on, the rules for trainees had better say "No orphans."
+=B: And make them list their parents' criminal records. Marriage fraud above all! (laughs)
+@NEWSD2 14-15 | Jan. 7, 2020 | 22:30
+#Truck Burns Near
+#Electric Town!
+#Driver Vanishes!
+At about 10 tonight, shots were heard near {Electric Town} in Area A. Residents found a truck in flames. It had hit drums of emergency water; its driver is gone.
+Two women and a child were seen running there before the crash. One resembled Atsuko Kawada (20), wanted for the murder of Mayor A. Police are questioning the neighborhood.
+@NEWSD2 16-17 | Jan. 7, 2003 | 19:30
+#Conference Hall Bombed!
+#All Five Mayors Lost!
+At about 7 this evening, the International Conference Hall, where the five areas were holding their security summit, was destroyed by a bomb planted by persons unknown. The five mayors attending were killed instantly. The disaster left more than 120 others dead and 200 injured.
+No one has claimed responsibility so far, and the police have the area around the hall on full alert. The bomb squad has only just begun to analyze the explosives. Officers are asking around the hall whether anyone suspicious was seen before the summit.
+The mayors who lost their lives are:
+=Area A: Shunsuke Ito (53)
+=Area B: Ryomei Hasegawa (56)
+=Area C: Koji Kudo (48)
+=Area D: Hiromi Kobayashi (58)
+=Area E: Kyoichi Sakaki (42)
+@NEWSD2 18-19 | Jan. 9, 2003 | 14:15
+#The Bomber Is a Woman!
+#Security Camera Triumph!
+Two days had passed since the bombing of the International Conference Hall on the 7th with no real progress in the police investigation. Now it turns out that a Security Company surveillance camera filmed a suspicious figure on the 5th.
+Analysis of the footage identified the culprit as Yoko Onda (27), a resident of Area A. The police raided her registered address at noon today, but she was not there. They have tightened the checkpoints throughout the five areas and are doing everything possible to find her.
+@NEWSD3 6-7 | Jan. 10, 2003 | 15:30
+#Only Now, a Statement!
+#Motive: Corruption
+The terrorist group "EARTH" has issued a statement claiming responsibility for the bombing of the five mayors as the accomplice of the culprit, Yoko Onda. Titled "Condemning Political Corruption," it describes in detail the mayors' cozy ties with business and the bribes they took under the name of political donations.
+Along with the statement, three men have turned themselves in to the police as the ones who carried out the bombing. Under questioning, the three named Yoko Onda (27) as leader of the operation.
+@NEWSD3 8-9 | Jan. 11, 2003 | 15:10
+#Yoko Onda Arrested!
+#Terrorist Squad Leader!
+Acting on information from Masatake Kato, one of the three men of the terrorist group "EARTH" who gave themselves up for the bombing of the five mayors, the police raided the warehouse district along the port of Area E, where Yoko Onda was thought to be hiding.
+Surrounded by the police, Onda put up no resistance, as though she had given up, and climbed into the police van by herself.
+Under questioning, however, she denies any part in the crime.
+@NEWSD3 10-11 | Mar. 8, 2003 | 15:47
+#Yoko Onda
+#Sentenced to Death!
+Yoko Onda (27), arrested on January 11 for the bomb murder of the five mayors, has not admitted the crime despite relentless questioning by the police. In view of its great impact on society, the case was brought to trial with exceptional speed.
+After the closing arguments today, the verdict was handed down: the accused, Yoko Onda, was sentenced to death. The execution is set for August 14 of this year.
+@NEWSD3 12-13 | Aug. 15, 2003 | 14:15
+#Yoko Onda
+#Executed at Last!
+Half a year after the Security Monitoring System came into force, citizens have finally regained their safe daily lives. The one whose crime led to it, Yoko Onda, ringleader of the bomb murder of the five mayors, was executed in the Area A Central Prison early this morning.
+The execution should have taken place yesterday as planned. But there was food poisoning in the prison, and Onda too was struck by severe stomach pains and taken to the prison hospital. The sentence was postponed until she recovered, and was apparently carried out today.
+Seven months and eight days after it happened, the bombing that filled the people with terror is, in effect, closed.
+@NEWSD3 14-16 | Jan. 8, 2020 | 10:05
+#Same Killer? Mayor B
+#Found Brutally Slain!
+#Scandal Spreads!
+The mutilated body of the missing mayor of Area B, Mr. {Kuniaki Ota} (49), was found in a garbage bin in an alley in Area A on a tip from a citizen. The police have confirmed his identity.
+The bullets in Mr. Ota's body are of the same type as those that killed Area A mayor Hidetaka Sugita, and the alley is close to the apartment of JBS news staff member Akira Tono (25), who is thought to be helping Atsuko Kawada escape. The police have therefore concluded that this too is the work of Kawada, on the run since murdering Mayor A. They are putting everything into the search for the three mayors still missing.
+Notes showing ties with Su Mayja, the agency Polly's and a certain construction company, and receipts for money, were also found on Mr. Ota. Suspicion is growing that, like the mayor of Area A, he was deeply involved in the money scandal.
+Atsuko Kawada's motive now looks more and more like that of the bomber of 17 years ago, Yoko Onda: "to condemn political corruption." Some citizens have even begun to see the serial killer as a hero.
+@NEWSD3 17-18 | Jan. 8, 2020 | 10:13
+#Central Ace Bank
+#Accused of Money
+#Laundering!
+Early this morning, money laundering came to light at the Central Ace Bank, which handled all the political funds of the murdered mayor of Area A, Hidetaka Sugita.
+Ryuichi Takase, manager of the bank's Area A branch, went out last night and did not appear at today's loan meeting. Bank staff visited his home, retrieved the data for the meeting from his bedroom and submitted it. But that data showed that large deposits from unknown sources had been made on the manager's authority, and that exactly the same sums were withdrawn a few days later in Ryuichi Takase's own name.
+The police and the Central Ace Bank are looking for Takase, but his whereabouts are still unknown.
+@NEWSD4 7-9 | Jan. 8, 2020 | 21:13
+#Mayors A and B:
+#The Shady Link!
+#Banks, Builders, Donations
+Today the Five-Area Special Tax Audit Bureau raided Burly Construction, rumored to have had secret dealings with the late mayors Hidetaka Sugita of Area A and Kuniaki Ota of Area B.
+Burly was found to be sharing almost all contracts for public buildings with its subsidiary, Safety Zone Co., and to have paid the two mayors large donations in return.
+Meanwhile the Central Ace Bank has traced for itself where the unexplained money went that its branch manager Ryuichi Takase, suspected of money laundering and still missing, had been withdrawing. Part of it had flowed to the two mayors.
+So both of the dead mayors were taking secret donations from the same source. With other money still unaccounted for, and possible links to the three missing mayors, there may be no end to this scandal joining all five areas.
+The Audit Bureau is widening its investigation with the cooperation of the Central Ace Bank.
+@NEWSD4 10-11 | Jan. 8, 2020 | 21:13
+#Mayor of Area C
+#Found Dead, Naked!
+The naked body of a woman who had been shot dead was found in a reservoir in Area A this afternoon. It has been confirmed to be the missing mayor of Area C, Ms. Chizuko Chono (48).
+Bullets of the same type as those that killed the mayors of Areas A and B were found in her body. The police have concluded that this too is the work of the fugitive serial mayor killer Atsuko Kawada, and are on her trail.
+@NEWSD4 12-13 | Jan. 8, 2020 | 21:18
+#Lady Mayor's Secret Vice
+#C Was a Sex Club Regular!
+A membership card for the exclusive sex club {CLUB PINK} was found in the pocket of the murdered mayor of Area C, Chizuko Chono. According to the card, she went there almost every day. Those around her could not hide their dismay at such conduct by the head of an administration.
+The mayor's first secretary said: "Years of worry and the stress of press coverage had affected the mayor's health, and she had begun attending the neurology department of the General Welfare Hospital. It seems that its 'Video Neurology' clinic introduced her to CLUB PINK as a way to relieve stress. I do not like to speak ill of the dead, but such conduct is unforgivable in a mayor, and I am deeply sorry."
+@NEWSD4 14-16 | Jan. 8, 2020 | 23:03
+#Pile of Bodies Found
+#at Welfare Hospital!
+#Chair Also Ran CLUB PINK!
+Our investigation has uncovered over a hundred bodies in the basement storeroom of the Video Neurology clinic of the General Welfare Hospital, where the late mayor of Area C, Chizuko Chono, is thought to have been a patient.
+Some were patients of the clinic, others were unregistered and had no medical records at all. No death certificates had been filed for the patients. How the hospital obtained the bodies without records is a mystery. All of them were kept frozen, and we are working to find out what they were being preserved for.
+We have also learned that the hospital's chairwoman, {Sachiko Kishi} (age unknown), was involved in running the exclusive members-only sex club CLUB PINK.
+The hospital made a selling point of cheap treatment "for the citizens," but it is rumored that, though deep in the red, it kept on receiving huge loans from the finance company Venture Finance.
+We will go on exposing the hospital's misdeeds, hidden behind the name of welfare.
+@NEWSD4 17-18 | Jan. 8, 2020 | 23:25
+#Arrest Over Illegal
+#Human Clone Tests!
+#Missing Mayor D Involved?!
+The police announced that they arrested Kenichi Sagano (34) this afternoon. The professor at Area B's public university was wanted for illegal human {clone} experiments.
+He was on the run in Area A when he reached one of the checkpoints manned by the large police force hunting the mayors' serial killer. Because his build closely resembles that of the fugitive Akira Tono, police spoke to him. He fled, was chased, and was caught with nowhere left to run.
+Sagano has told the police that the missing mayor of Area D commissioned him to carry out the cloning experiments.
+@NEWSD4 19-20 | Jan. 7, 2020 | 22:40
+#Shoot-to-Kill Order
+#on Atsuko Kawada!
+A PDA with the same ID as the one Atsuko Kawada was using in her escape was found today in a shop in Area A's Electric Town. Cartridges from the gun that she carries were also found near the scene of the burning truck close by.
+There was a great deal of blood at the scene and the truck driver is still missing. The police have therefore newly named Atsuko Kawada an especially dangerous person and made the exceptional announcement that officers' self-defense will take priority when arresting her.
+@NEWSD5 5-6 | Jan. 9, 2020 | 19:15
+#Mayor of Area D Found
+#Dead in the Museum!
+#Clone Labs Exposed!
+In the room of Hiroki Nakae, director of the {Museum} where serial mayor killer Atsuko Kawada had been hiding, the body of another of her apparent victims was found: Area D mayor Daiichi Dojima (50).
+With the police surrounding the Museum, Kawada got out by the back door and through the woods. She is still on the run.
+Several hundred preserved human bodies, apparently supplied by the General Welfare Hospital, were found in the Museum's storage, along with a laboratory for genetic manipulation. It is now widely believed that the Museum was conducting illegal human cloning experiments.
+Investigators are looking for connections between the recently exposed disappearances of CLUB PINK regulars and the frozen bodies at the hospital.
+@NEWSD5 7-10 | Jan. 9, 2020 | 22:32
+#Is Your Neighbor
+#Really Your Neighbor?
+#Clones by the Dozen!
+Kenichi Sagano (34), the professor at Area B's public university arrested for illegal human cloning experiments, has confessed that they were carried out at the Museum for many years.
+According to Sagano, experiments in human cloning by the same method were going on even before the cloned sheep Dolly was announced in 1997.
+Cryonic preservation, which began in 1972, was eagerly taken up by wealthy patients with diseases that the medicine of the day could not cure. Dreaming of the medicine of the future, they climbed one after another into freezing capsules. The university too did research on it, funded by large donations from a certain wealthy man. But in 1985 it was found that the brain could not be properly revived after thawing. The donations were withdrawn, and not only the research but the university itself was in danger.
+The following year the Central Ace Bank asked the university to research human cloning in exchange for a large donation. To survive, the university agreed. As the work grew, keeping it secret on campus became difficult. The building of the Museum served as a pretext to set up a laboratory for mass-producing clones in its basement, and the research went further still.
+Sagano entered the university's graduate school at 15 and took part in the project from 2001. He says that more than 200 human clones have been produced so far.
+The university of Area B denies the story, but the police have already begun to search it.
+@NEWSD5 11-13 | Jan. 9, 2020 | 22:33 | photo
+#Dirty Money Around the Five Mayors!
+#Police Commissioner a Laundering Client!
+~
+The Central Ace Bank has traced and made public almost all the routes of the unexplained money withdrawn by its branch manager Ryuichi Takase, who is still missing.
+The route by which the late mayors Hidetaka Sugita of Area A and Kuniaki Ota of Area B took secret money has now led to five more. First to surface were the names of three other mayors: C and D, already dead, and E, still missing. The Five-Area Special Tax Audit Bureau has begun to search the homes of the three, whose families are in the midst of grief.
+The sixth name to surface was that of the Police Commissioner. He is directing the hunt for serial killer Atsuko Kawada, but entirely with a private force under his own command. Its actions and whereabouts are not revealed even inside the police, and regular officers are now looking for him.
+As for the seventh route, the name on the account is protected by high-level security. The person clearly exists, but has not been identified.
+@NEWSD5 14-15 | Jan. 10, 2020 | 0:31
+#Mayor of Area E Found
+#Dead in Public Toilet!
+The last of the five missing mayors, Etsushi Ejima (47) of Area E, was found dead in a public toilet at a warehouse owned by the Security Company.
+Bullets of the same type that killed the other four mayors were found in his body, and the police have concluded that this too was the work of Atsuko Kawada, wanted as the mayors' serial killer.
+That means Atsuko Kawada has murdered all five mayors. In a case without precedent since the Security Monitoring System came into force, the police are using all their strength to track her down.
+@NEWSD5 16-18 | Jan. 10, 2020 | 0:31 | photo
+#Late Mayors' Money Scandal Exposed!
+~
+Data backing up the money routes traced by the Central Ace Bank turned up in a portable computer carried by Area E mayor Etsushi Ejima, who was found tonight.
+This makes the money scandal around the five late mayors, which we have been pursuing, an established fact.
+According to the data, the money, laundered clean by the Central Ace Bank, made its rounds among the rumored companies by way of the five mayors' secret accounts. It also records that the vast sums sent for laundering all came from the secret account of the Police Commissioner.
+But who is the seventh person, the final destination of all that money? The answer is still wrapped in mystery.
+@NEWSD6 6-7 | Jan. 10, 2020 | 0:34
+#Police Chief an Arms
+#Dealer! That's How the
+#Money Scandal Began!
+Secret arms deals, it has emerged, were the real source of the vast funds that the Police Commissioner supplied to the Central Ace Bank for laundering. This was revealed at the General Welfare Hospital by a survivor of the Commissioner's private force, which had been out to arrest Atsuko Kawada.
+The Commissioner apparently smuggled weapons, provided by a certain company, out of the five areas by routes of his own. The huge profits were laundered through the Central Ace Bank and flowed into the five mayors' secret accounts.
+With one scandal after another around the five mayors, citizens have begun to demonstrate in the streets, and some now call Atsuko Kawada, the suspected serial killer, a hero.
+@NEWSD6 8-9 | Jan. 10, 2020 | 0:34
+#Human Bodies for Sale!
+#Sachiko Kishi Vanishes!
+It is now clear that the many preserved bodies found at the General Welfare Hospital were supplied to Area B's public university and the Area A Museum as material for clone experiments, and also where they were collected.
+Today the password to the secret data of the hospital, chaired by Sachiko Kishi, was broken. It revealed that the bodies had been gathered by the talent scouts of Polly's, the agency she runs.
+Kishi was also shown to be the secret owner of the underground sex club CLUB PINK, and the police continue to look for links with the many disappearances around it.
+Sachiko Kishi, the real head of all these businesses, has gone into hiding.
+@NEWSD6 10-11 | Jan. 10, 2020 | 2:31 | hole2
+#Police Chief a Suicide!
+#The 7th Person Is the
+#Security Co. President!
+The Police Commissioner, whose arms smuggling lay at the root of the money scandals, was found dead in his office at the Area A Police Center. He had apparently shot himself in the temple with his own favorite gun. A note on the desk said, "I was a puppet." The police believe that he killed himself because everything had come to light and he had no way out.
+The password at the end of the note revealed who owns the secret account that all the money poured into: Ryou Urata, president of the Security Company!
+That the company at the center of the Security Monitoring System was involved is causing great shock in the five areas.
+@NEWSD6 12-13 | Jan. 10, 2020 | 3:22
+#Sachiko Kishi Arrested,
+#Surrounded by Clones
+#of a Boy!
+Sachiko Kishi, the wanted president of the talent agency Polly's, was arrested in the basement of a villa that she owns in Area D.
+Kishi was suffering from hallucinations due to habitual drug use. She was clinging to one of the preserved bodies and murmuring, "I only wanted this child..."
+The dozen or more embalmed bodies lined up around the room all had the same face and build. They were clones of a boy thought to be about 14.
+In the same room, records were found of bodies shipped to Hiroki Nakae, director of the Area A Museum, where the clone laboratory was. The full story of the human cloning experiments and the preserved bodies found at the General Welfare Hospital is now clear.
+@NEWSD6 14-16 | Jan. 10, 2020 | 3:54
+#Security Monitoring
+#System Collapses!
+#Citizens Reject Control!
+The five mayors' money scandal, the laundering at the Central Ace Bank, the preserved bodies at the General Welfare Hospital, Polly's and CLUB PINK, which procured people, the Museum with its clone laboratory, and the arms smuggling by the Police Commissioner: every company and person involved in this chain of events has now been shown to have had ties to the Security Monitoring System.
+The companies' secret data also proves that the one pulling the strings in the end was the core of that system, the Security Company. The police are widening their investigation to ask whether these people and companies were also behind the bombing of the International Conference Hall 17 years ago, which brought the system into being.
+Atsuko Kawada, wanted as the serial killer of the five mayors, appears in all likelihood to have been drawn into these events. All police units are heading for the Security Company, where her last call to the police was traced to, in order to protect her.
+The demonstrations sparked by the case are growing fiercer. There are cries that the Security Monitoring System is not needed, and protest rallies are being held in front of the companies involved.

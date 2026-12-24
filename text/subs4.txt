@@ -1,0 +1,62 @@
+; End credits (picture scrolls; each cue covers the names on screen)
+#ENDROLL
+8.5 15.9|<< STAFF >> / Planning & Production: Kyoichi Mori
+16.0 23.4|Producers: Takayuki Sugisaki, Hiroki Miyagawa / Director: Tsutomu Kashima
+23.5 26.4|Assistant Director: Tadashi Otsu / Photography: Osamu Fujiishi
+26.5 29.9|Lighting: Masao Kanazawa, Fumitaka Nakamoto / Art Direction: Hidemitsu Yamazaki
+30.0 32.9|Editing: Yoshiyuki Abe / Sound Recording: Nobuhiro Shibayama
+33.0 35.9|Script Supervisors: Ayako Okudaira, / Misako Kawamura
+36.0 38.4|Video Engineers: Nobuhiro Isonishi, / Hitoshi Owatari, Katsumasa Nodera
+38.5 40.9|Music: Hiroyuki Nagashima, / Hisahiko Horiuchi
+41.0 42.9|Casting: Yoko Aminaka / Production: Yoshihiko Harada, Shinji Komiya
+43.0 45.9|Programmer: Naoya Sasaki / Digital FX: Tsuyoshi Katsuno
+46.0 48.1|Story: Yuji Hashimoto / CG Production: Junro Hirai, Hitomi Kamoi,
+48.2 50.9|Masahisa Adachi, Eiji Hasegawa, Takuya Kasai, / Koichi Ogawara, Minako Tasaka, Tomoko Ikeba
+51.0 54.5|Game CG: Takamori Kawakubo / Game Production: Masaharu Egawa
+54.6 57.1|Sub Programmer: Masakatsu Matsuyama / Camera Assistant: Sohei Tanigawa
+57.2 59.3|Lighting Assistants: Hidehito Ono, / Tatsuo Yamamoto, Noriyuki Ohara, Susumu Haga,
+59.4 61.9|Tomoo Minamizono, Hideaki Seno, / Yasuyuki Sakairi, Keisuke Saito, Ayako Hashimoto
+62.0 65.5|C.A.: Jun Taniguchi / Art Assistants: Shuichi Kokumai, Kaoru Nishimura,
+65.6 67.9|Kazutsugu Kakezuka / Set Dressing: Koichi Hirai, Kumi Tsuruoka
+68.0 70.4|Props: Takeshi Iwai, Kenichi Hamashima / Assistants to the Director: Noboru Takemoto,
+70.5 72.9|Shinya Masuda, Kensaku Miyashita / Stylist: Masami Saito
+73.0 75.4|Wardrobe: Toshie Tachikawa / Makeup: Mikako Sumiyoshi, Harumi Matsukura
+75.5 78.1|Sound Effects: Masaki Shindo / Assistant Editor: Kazuhiko Saito
+78.2 81.1|Assistant Sound Effects: Mari Nishikori / EED Operator: Etsunori Nagata
+81.2 83.9|EED Assistant: Wataru Kawamoto / MA Operator: Kenji Taniyama
+84.0 86.9|Fight Choreography: Tatsumi Nikamoto / Gun Advisers: Yuichi Karasawa, Tsuyoshi Konishi
+87.0 89.9|Special Effects: Hiroyuki Hatori, Kazuki Hashimoto / Still Photography: Akira Okugawa
+90.0 92.9|Production Chief: Yoshiharu Harada / Production Manager: Toshinori Sakuma
+93.0 95.4|Production Assistant: Aiko Kannami
+95.5 97.9|<< CAST >>
+98.0 101.9|Atsuko: Yoko Imai
+102.0 105.1|Akira: Takamasa Ariyoshi
+105.2 108.1|Zen: Kanta Ogata / Ryou: Hiroshi Izawa
+108.2 111.3|Yoko: Kumiko Kim / Boy: Takashi Ichikawa
+111.4 113.9|Assassin A: Shunsaku Kudo / B: Toshimasa Nabeshima
+114.0 116.4|C: Mika Kumagai / Hiroki: Yuki Tanaka
+116.5 118.6|Assassin E: Kensuke Toida / Stalker: Osamu Nakajima
+118.7 120.6|Atsuko as a child: Miwa Hara / Hiroki 2: Minoru Sakagami
+120.7 122.3|Atsuko's Stunts: Sachiko Kurimoto / Assassin E's Stunts: Toru Kadowaki
+122.4 123.8|Guards: Hiroaki Tokoro, Hideo Anzai
+123.9 126.0|Misa Uyama, Yuichi Masuda, Yuka Arai, / Takeshi Oshio, Tomoko Kishimoto, Takahiro Togawa,
+126.1 128.2|Ren Urano, Yoshihiro Fukuda, Yasunori Matsuda, / Nobutaka Inaba, Akinori Horiki, Ryuichi Ida,
+128.3 130.4|Yoshiko Nishi, Masataka Kano, Shirotoshi Endo, / Noriken Sonoda, Ryo Kimoto, Katsuo Takahashi,
+130.5 132.6|Seiichi Hirose, Torataka Uekusa, Yasushi Higuchi, / Mitsuhiro Takahashi, Hiroshi Otaka, Naoki Saijo,
+132.7 134.8|Kazuki Maehara, Akihiro Takizawa, Kazuhiro Inoue, / Shusaku Fujiwara, Yuichi Aida, Fumiaki Matsuoka,
+134.9 137.0|Kazuyuki Nakamoto, T. Tanaka, Koji Hasegawa, / Kunihiko Matsunaga, Koji Hatta, Eiji Kato,
+137.1 139.2|Takayuki Akaike, Hayato Shibasaki, Shinji Shimizu, / Atsushi Nakamura, Shigeki Maeda, Tatsuya Otake,
+139.3 141.5|Koji Sasaki, Kozaburo Iwaki, Akira Takahashi, / Masamitsu Takechi, Yasutoshi Muramatsu,
+141.6 143.7|Shinichiro Watanabe, Masashi Ogawa, / Yoshiharu Maekawa, Takenori Ito, Takashi Kondo,
+143.8 145.9|Junichi Kikawa, Akihiro Matsunaga, / Kazuyuki Ishihata, Yoshihiro Takeda,
+146.0 148.1|Hiroyuki Konishi, K. Hanazawa, Koichi Ishida, / K. Yokoyama, Hayato Tanikado, Minoru Okada,
+148.2 150.3|Yoshiyuki Misa, Kazuya Ishizawa, Eiichi Yamamoto, / Nobuyuki Akana, Fumihiro Ono, Ryosuke Yamatani,
+150.4 152.5|Takemasa Kobayashi, Tetsuya Adachi, / Naoyuki Fukumoto, Keisuke Kubota,
+152.6 154.7|T. Murakami, Takashi Furuya, Eiichi Tanaka, / Kensuke Naraki, H. Kitaoka, T. Nishizawa,
+154.8 157.5|D. Adachi, H. Ohashi, Katsuhide Takagi, Y. Morita, / Shintai Ito, T. Kotobuki, Toshio Kayashima
+158 162|<< WITH THE COOPERATION OF >>
+162 166|Toei Tokyo Studios, Toei AV Division, / Tokyo Biko, Eiko, Daiichi Isho,
+166.1 170|Big Shot, Office Lee, Asuka Loca-Lease, / Bushi Racing, Carfit, Takumi Produce,
+170.1 174|Urban Actors, Theatre Academy, / Sakae Production,
+174.1 180.5|BBCO, Maeno Co., Ltd., Tokyo Marui Co., Ltd., / Marushin, Uncle
+209 217.5|This work is dedicated to Shirotoshi Endo.

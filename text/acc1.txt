@@ -1,0 +1,198 @@
+; DATA/ACCESS1  idx|text   (auto-wrapped to the picture; || separates the two reply choices)
+2|SIGNAL
+6|Their signal is too weak. / Please call again in a while.
+9|Akira Tono
+10|Police Center
+11|Hotel Front Desk
+12|Police
+13|Orphanage
+14|Are you hurt?!
+15|Just our luck. On your birthday, of all days.
+16|Are you all right?! You're not hurt?!
+17|I'm fine. Not a scratch.
+18|...Thank goodness.
+19|This is bad. The way things are here...
+20|And I was finally going to see you after a year...
+21|I'm sorry. I don't think I'll make it on time.
+22|It's not your fault, Akira.
+23|People are calming down. We're all getting off.
+24|Be careful.
+25|I know. You too... be care...
+26|Akira!
+27|The news just said there was an explosion...
+28|An explosion! But why? Terrorists?!
+29|I don't know.
+30|Come to think of it, on this train... summit... mayor...
+31|Akira!
+32|Atsuko... signal... breaking up... wait at... my...
+33|What's the matter? Your ID number, please.
+34|ID number F43168801.
+35|ID number confirmed.
+36|In the bathroom of Room 1208 at the Hotel Listel, / I saw a huge amount of blood!
+37|Atsuko Kawada... You again? / Is this some kind of joke? / You made a nonsense report at a police box, too.
+38|It's true! I wasn't lying before, either!
+39|I'm sorry, but we have our hands full with the missing Area A mayor. We have no time to spend on you.
+40|I saw blood! It could be a murder!
+41|I'm sorry, but we have our hands full looking for the missing Area A mayor. We have no time for you.
+42|I'm a trainee at the Area E Police Center. Please! Something's happened here. It could be a murder.
+43|You are a trainee, not a police officer. / The police can't act on guesswork.
+44|What if somebody's dead? / Once they've been killed, it's too late!
+45|Our goal is to stop murders before they happen. If you have footage of a murder plot, do send it in.
+46|How could I possibly have that?!
+47|I may only be a trainee, but I want to be a police officer. I can't just ignore a crime.
+48|If you act on your own, the Police Center will bear the responsibility. If you want to be a police officer, kindly behave with some discipline.
+49|This isn't guesswork!
+50|In any case, please send us footage of somebody being killed.
+51|Wait a minute...
+52|That's it! Maybe it was that man!
+53|What man?
+54|The suspicious man I told you about!
+55|Ms. Kawada, we seem to be back where we started. / I have no time for this. Goodbye.
+56|Wait a minute...
+57|How may I help you? / Our hotel offers every service a guest could wish for.
+58|In the bathroom... I found a huge amount of blood.
+59|...There must be some mistake. / Our hotel's security system is flawless. / Such a thing could never happen here.
+60|But I did see it. With my own eyes.
+61|Forgive me, but your room used a great deal of hot water. Perhaps you stayed in the bath too long?
+62|What's going on, Atsuko? What happened?!
+63|You're the one who told me to come to this hotel!
+64|Me?! When did I say that?!
+65|At the station! You told me to come here!
+66|That can't be. I only just got a signal back.
+67|Then that call... Who on earth was it from?
+68|Someone called you pretending to be me...
+69|But it was definitely your face, Akira...
+70|They must have used footage from our calls to fake an image of me.
+71|I didn't kill anyone! Believe me, Akira!
+72|Calm down... It's me, Akira! / The Akira whose train blew up on the way back to Area A to see you for the first time in a year!
+73|Then... that call was...
+74|They used my face to lure you to that hotel...
+75|But... how did they know about you and me? / Don't tell me... they stole your data through my ID... / and faked a call?
+76|I know! You could never do a thing like that!
+77|I came to this hotel, just like you told me to... / And then this happened...
+78|I... I never told you any such thing.
+79|Then... that call... Who on earth was it from?
+80|Did that call really come from me?!
+81|Are you... really Akira?
+82|What...?
+83|Can you prove that you're Akira? / On the news, even I was a mayor's killer!
+84|I swear... I swear I didn't do it.
+85|Whether you did it is irrelevant. There is footage of you as a person to be arrested, and that is enough. Police will be there shortly. Wait quietly in that room, and don't get any strange ideas!
+86|Wait! Just wait a minute...
+87|I don't know anything about that footage! / Somebody must have set me up!
+88|Are you calling the Security Monitoring System faulty?! What is more reliable than its footage?!
+89|Well...
+90|You are the killer! We're on our way to you now. / As a trainee, you know how to handle a gun, / so we will come fully prepared. / Resist, and we will shoot you dead.
+91|Please, wait a...
+92|Come to think of it... a strange man followed me!
+93|Anyway, get out of that hotel before the police catch you, and make your way to my apartment! The police only believe what their cameras show. Once they have you, nothing you say will help!
+94|What about you, Akira...?
+95|Don't worry! I'm heading to my apartment too. / And... there may be more fake calls. / From now on, you be the one to call me! / I've just sent you some map data. / Now hurry!
+96|A strange man?
+97|I got a weird message saying "You're the one." When I turned around, he was staring right at me.
+98|So the message was from him!
+99|I don't know. But he's also the one who came into my hotel room and threw a gun at me!
+100|It's just like Yoko Onda.
+101|Yoko Onda... The one you were investigating today?
+102|Yeah. Yoko Onda was executed for murdering the five area mayors 17 years ago... I think somebody framed her, too. With fabricated footage, just like yours...
+103|...Fabricated footage?
+104|How may I help you?
+105|This is Atsuko Kawada. I called earlier.
+106|Atsuko Kawada!!!
+107|I'm... I'm not a murderer!
+108|Atsuko Kawada, every officer has the footage of your crime. You can't talk your way out of it!
+109|The door won't open!
+110|We have locked your room. / Please wait there until the police arrive.
+111|Atsuko Kawada? You've committed yet another crime: / tampering with the hotel's security system! / Leaving that room won't get you out of here. / We have officers posted all over the hotel. / It's no use resisting!
+112|All front desk lines are extremely busy. / Please wait a while and call again.
+113|Atsuko Kawada? You've committed yet another crime: / tampering with the hotel's security system! / Leaving that room won't get you out of here. / A large force has the entire hotel surrounded. / It's no use resisting!
+114|Is this Atsuko Kawada?! / You're Atsuko Kawada, aren't you?!
+115|That's right!
+116|The hotel is surrounded. Give up and come out.
+117|No! I'm not the killer!
+118|Still singing that old song?
+119|Somebody set me up!
+120|The footage of the mayor's shooting is a 75% match for you. What's more, your fingerprints are all over Room 1208, where he was killed. / Face it: there's no way out for you!
+121|Put my chief at the Police Center on. / My chief will tell you I'm innocent!
+122|Atsuko Kawada, you are no longer on the Police Center's trainee list, and your chief is no longer your chief. In fact, your chief gave us a detailed report on you to help us catch a murderer.
+123|No...
+124|A pity. By spring you'd have been one of us.
+125|The front desk is now closed. / We apologize for the inconvenience. / We will reopen as soon as the killer is caught.
+126|Atsuko Kawada! Come out, wherever you are!
+127|It's a trap! Why would I want to kill the mayor?
+128|That has nothing to do with it. / The footage of the mayor's shooting is a 75% match for you. What's more, your fingerprints are all over Room 1208, where he was killed. / Face it: there's no way out for you!
+129|Atsuko Kawada! Come out, wherever you are!
+130|Put my chief at the Police Center on. / My chief will tell you I'm innocent!
+131|Atsuko Kawada, you are no longer on the Police Center's trainee list, and your chief is no longer your chief. In fact, your chief gave us a detailed report on you to help us catch a murderer.
+132|No...
+133|A pity. By spring you'd have been one of us.
+134|Atsuko? Is that you, Atsuko?! Where are you?
+135|Akira! Why couldn't I reach you until now?
+136|I don't know. My PDA may have been damaged in the crash. Are you all right?
+137|I'm out of the hotel! But police are patrolling outside.
+138|Be careful. I tried calling the orphanage, but it seems no calls can get out of Area A. They're jammed.
+139|Akira... I'm scared.
+140|Akira, what should I do?
+141|Pull yourself together, Atsuko!
+142|I can never be a police officer now.
+143|What?
+144|My name's gone from the Police Center! / They've expelled me...
+145|Expelled you...
+146|I've hurt so many people with this gun...
+147|It's all right! If you're innocent, it was self-defense. The police made you a murderer based on that fake footage alone, and they meant to kill you from the start, not arrest you.
+148|Yes, they were trying to kill me...
+149|They framed you, but if you were arrested, your testimony might raise at least a few doubts. That must be what the real culprit was thinking.
+150|But to have that kind of influence over the police...
+151|The culprit seems to be more powerful than I thought. / There may be politics involved.
+152|And I've hurt so many people with my own hands...
+153|What if I never get to see you, Akira...?
+154|Don't talk like that. I promise I'll clear your name! / First get somewhere safe. Hurry to my apartment.
+155|Okay...
+156|From my apartment I can reach my friends at JBS. / Then I'm sure we can prove you're innocent and find out who really did it!
+157|Who really did it...
+158|My ID data may not even exist anymore.
+159|I know! The Area A map I sent you shows a district called Electric Town. Before you come to my apartment, stop there and get a new PDA.
+160|A new PDA?
+161|Then nobody can tap your calls, and I'll be able to call you, too.
+162|Okay, I will.
+163|Good... Once you have it, call me from your new ID. / Then let's meet at my place.
+164|Calm down, Atsuko. However hard they try to erase you, I'll still believe in you, and in your innocence.
+165|But... I'm scared... What if the culprit took Akira's PDA? Even you, the person I'm talking to right now... How do I know you're really Akira?
+166|You mustn't doubt me!... I'm Akira. If you start doubting even me, you'll have nothing left to believe in.
+167|...
+168|Trust me, Atsuko. Whatever you hear from now on, you and I must believe in each other.
+169|...
+170|Your birthday present is waiting at my apartment... / It's the thing you've been wanting. An impostor couldn't know that, could he?
+171|...I'm sorry... for doubting you... I just can't stand not being with you... Where are you?! You're the only one I can turn to! I want to see you, Akira!
+172|We just have to hang in there! Now listen calmly. The Area A map I sent you shows a district called Electric Town. Before you come to my apartment, stop there and get a new PDA.
+173|A new PDA?
+174|Then nobody can tap your calls, and I'll be able to call you, too.
+175|Okay, I will.
+176|Good... Once you have the PDA, call me from your new ID. / Then let's meet at my place.
+177|Atsuko Kawada! Where are you?!
+178|...
+179|You've been classed as a Type 1 Violent Offender!
+180|A Type 1 Violent Offender!
+181|That means we no longer have to take you alive. / If the situation calls for it, we may end your life!
+182|This is insane! Somebody's pulling your strings. / Can't you see that...?
+183|This is the Police Center.
+184|Please, let me speak to my chief! / Or to my roommate, Ryoko!
+185|Persons not on our list are not permitted to contact Center personnel.
+186|It's me. Atsuko Kawada, a trainee.
+187|Atsuko Kawada? Your ID number, please.
+188|F43168801.
+189|Confirming. One moment, please.
+190|...
+191|Atsuko Kawada, you are not on the trainee roster.
+192|That's a mistake. Somebody must have erased me.
+193|Your ID is not on the list of Area E residents, either.
+194|And after a whole year, too...||The news said there was a blast...
+195|It's true! I wasn't lying before!||I saw blood! It could be a murder!
+196|What if somebody's dead?||I'm only a police trainee, but / I can't just ignore a crime.
+197|This isn't guesswork!||That's it! Maybe it was that man!
+198|You told me to come here!||Akira, I didn't kill anyone! Trust me!
+199|I swear... I swear I didn't do it!||I know nothing about that footage! / Somebody set me up!
+200|Somebody set me up!||Get my chief at the Police Center. / My chief will tell you I'm innocent!
+201|Akira! Why couldn't I reach you?||Akira, what should I do?
+202|This gun has hurt so many people...||What if I never see you, Akira...?
+203|My ID data may be gone by now.||My own hands have hurt so many...

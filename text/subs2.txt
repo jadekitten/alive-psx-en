@@ -1,0 +1,210 @@
+#MOV_201
+38.0 41.6|Perhaps it's about time / he was silenced.
+42.1 42.7|Understood.
+43.4 46.2|The video of the gunfight / in Electric Town has just arrived.
+47.0 47.6|All right.
+67.1 67.8|It can't be...
+193.0 194.1|It wasn't me.
+194.8 196.9|I didn't kill anyone!
+226.5 226.9|When?
+228.1 229.3|Tomorrow.
+230.3 231.4|So soon?
+231.5 232.2|Yeah.
+233.4 236.5|Do you remember when the five mayors / were killed by a bomb 16 years ago?
+236.9 237.4|Yes.
+238.8 241.2|I want to know the truth.
+242.8 243.5|Akira...
+245.8 247.3|Don't do anything dangerous.
+248.1 250.9|It'll be fine. / The chief is backing me up.
+253.1 254.8|I don't want to be alone any more.
+271.9 273.3|Did you get to my place safely?
+274.9 275.6|Where are you now?
+276.1 277.8|I couldn't wait, / so I'm walking along the tracks.
+278.9 281.5|On the way here, / that man from the hotel attacked me again.
+283.0 284.3|What? Are you hurt?
+285.0 285.4|I'm all right.
+286.8 288.6|Did you record the attack?
+289.5 289.9|Yes.
+290.4 291.1|Send it to me.
+296.6 297.8|I'll be right there, so the room--
+#MOV_202
+89.7 90.4|Akira?
+#MOV_203
+78.8 80.7|Hiding there won't help you!
+#MOV_205
+38.9 41.0|Akira, help me!
+41.7 42.3|What happened?
+46.7 49.0|Listen, get out of there right now!
+49.7 50.8|Where should I go?
+53.2 56.0|The mountain pass. I'll send you a map. / Let's meet up there.
+56.6 60.5|Police headquarters announces that Kuniaki Ota, / the missing mayor of Area B,
+60.5 64.3|was found dead a short while ago.
+65.0 69.6|Video recorded by the Security Company's cameras / shows that the killer is Atsuko Kawada, 20,
+69.6 74.0|who is already wanted / for the murder of the mayor of Area A.
+75.0 80.5|The police and the Security Company's monitoring / system are closing in on Kawada.
+82.3 88.0|Kawada seems to be on the run, committing / crimes in contact through a portable computer.
+88.0 92.0|After decoding her messages, police identified / the person sending her information as
+92.0 97.2|Akira Tono, 25, of Area E, / a former JBS news reporter.
+97.2 100.1|He is now wanted / as an accessory to murder.
+101.0 106.0|Police say that Kawada and Tono belong to the same / radical group as Yoko Onda,
+106.0 111.3|the mastermind who killed the mayors of / the five areas with a bomb 17 years ago,
+111.8 114.7|and are doing everything possible / to protect the three remaining mayors.
+124.0 124.8|Stop!
+144.7 147.5|There she is!
+156.2 157.3|Stop!
+167.4 168.6|Stop!
+#MOV_207
+0.5 1.2|Get in!
+2.0 3.1|Keep still!
+17.2 17.6|Get in!
+26.6 27.0|Get in!
+28.0 28.9|Keep still!
+#MOV_208
+165.5 166.8|Let me go.
+168.7 171.2|We have orders from the President / to bring you with us.
+172.2 173.4|Then tell Ryou this.
+175.2 179.6|There is something / I have to do right now.
+183.2 184.5|Let me out.
+187.5 188.4|Stop the car.
+190.2 191.1|Stop the car!
+191.6 192.5|Please don't worry.
+193.4 195.2|We will bring Atsuko safely too.
+#MOV_209
+68.5 70.7|Akira, are you all right?
+71.3 72.1|I'm fine.
+72.5 73.3|Where are you?
+74.0 75.8|The rail yard. And you, Akira?
+76.3 77.7|Intelligent Square.
+78.5 79.9|Intelligent Square?
+80.6 83.3|Yeah. In the video you just sent me,
+83.3 84.9|there's someone I can't believe.
+85.8 87.0|Someone you can't believe?
+87.8 90.4|The mastermind who killed / the five mayors 17 years ago,
+91.0 93.3|and who should be dead, executed: / Yoko Onda.
+93.8 94.4|But why?
+95.0 95.9|I don't know.
+96.5 99.2|But I have an idea who / the person that looks like her could be.
+100.1 100.6|Let's meet.
+101.5 102.9|I'll be waiting at Hiroki's place.
+#MOV_2091
+95.8 96.7|Come here!
+136.8 137.4|Don't shoot.
+142.0 144.5|We didn't come here to kill you.
+145.5 149.4|We came to save you, / on the orders of a certain person.
+150.7 151.4|Why?
+155.2 157.2|Why would you have to save me?
+158.6 160.7|Why do I have to run?
+161.4 162.4|Who are you?
+164.0 165.8|I can only ask you to trust me.
+173.6 175.7|Will you come with me quietly?
+181.6 184.6|The one who ordered us to bring you is--
+255.5 256.8|Atsuko isn't coming, is she?
+258.9 261.4|I will protect Atsuko, whatever happens.
+262.4 263.5|The way you protected me?
+266.6 270.5|To protect someone means to fight.
+271.9 273.3|Can you tell her the truth?
+275.7 277.4|I can't do that.
+288.2 289.7|It's just like 17 years ago.
+291.5 296.8|You can't save Atsuko.
+301.1 304.8|I will save Atsuko.
+309.5 311.7|Why did you give Atsuko the earring?
+320.2 324.9|A young man named Akira / should know about Atsuko.
+344.9 346.4|Thank you.
+#MOV_210
+0.0 0.7|Are you all right?
+1.6 2.5|More or less.
+3.1 7.4|But they took the earring / you gave me, Akira.
+8.6 9.4|The earring?
+10.9 11.9|Why the earring?
+13.6 16.2|Maybe it was really my earring / they were after.
+16.8 17.4|Why?
+19.1 20.2|It's just a feeling.
+23.6 25.4|Atsuko, wait a second.
+27.6 29.9|[I want to save Atsuko. Please help me!! / Yoko Onda]
+30.1 31.0|Yoko Onda...
+31.0 32.3|Atsuko...
+32.3 34.4|Yoko Onda is alive!
+34.9 35.5|What do you mean?
+35.6 37.0|I don't know.
+38.1 39.6|She just says she wants to save you.
+40.2 42.0|Me? Why?
+42.5 46.1|Anyway, I'll see Yoko Onda, / then go to Hiroki's place.
+46.5 48.6|Akira... be careful.
+49.3 49.9|You too.
+65.4 68.8|Why... Why do I only have one of them?
+70.1 71.9|Why am I alone?
+#MOV_211
+115.6 117.6|Do you want to kill me that much?
+126.3 127.2|Do you?
+144.5 146.3|Who are you?
+152.3 154.2|You people never say anything, do you?
+156.2 158.2|And you call yourself human?
+160.5 162.3|Do you have to kill me, whatever it takes?
+#MOV_212
+85.1 86.7|Hiroki! / Come in, quickly.
+90.5 91.5|Akira told me everything.
+92.2 93.7|Leave the rest to me and get some rest.
+94.6 95.8|It's the corner room / on the second floor.
+96.3 96.9|Thank you.
+112.8 115.1|It seems that a woman / ran in here.
+116.3 117.4|Have you seen her?
+120.3 121.4|No, I haven't.
+122.0 124.0|Would you mind / if we searched the building?
+124.1 125.9|The security of this museum is perfect.
+126.8 129.1|If anything suspicious happens, / I'll let you know at once.
+130.5 131.2|All right.
+132.7 134.3|This woman is a murderer.
+135.0 136.3|Please be very careful.
+136.7 137.4|I will.
+191.9 193.3|Yes?
+202.9 204.7|You must be tired.
+206.0 207.4|Please relax and rest.
+207.9 209.1|Thank you for everything.
+210.7 211.7|What about Akira?
+213.9 215.3|Akira isn't with you, then.
+216.2 216.6|No.
+217.5 219.2|He should be here soon.
+222.3 223.7|I hope he gets here safely.
+226.3 226.8|Um...
+228.9 230.5|We didn't do those things.
+232.1 232.8|We really didn't.
+233.5 235.4|Akira isn't the kind of guy / who'd do that.
+235.8 237.8|I know that very well, too.
+371.1 372.4|Akira?
+372.5 375.2|So you got there safely.
+376.1 377.7|Hiroki helped me.
+378.7 379.3|Good.
+379.8 381.3|Yoko says she wants to talk to you.
+382.2 382.7|What?
+386.9 387.9|Atsuko.
+389.1 389.6|Yes?
+391.6 392.6|I'm so sorry.
+394.6 395.1|No...
+395.7 396.9|The same as this earring--
+#MOV_213
+96.5 97.8|Let's go and welcome our guest.
+245.0 246.8|Stop!
+247.5 249.0|Atsuko!
+266.4 267.6|Atsuko!
+269.6 271.2|Atsuko!
+273.8 276.0|I'm sorry, Atsuko!
+277.5 280.6|I'm sorry... / Mother?
+280.7 283.0|Are you my mother?
+293.0 296.3|No! No!!
+#MOV_214
+67.4 71.0|No... Hiroki!
+73.8 75.2|Ah... Atsuko...
+90.0 91.5|This...
+91.6 94.3|Atsuko...
+94.5 97.0|Take this...
+97.5 100.9|Never let go of it.
+101.1 104.0|This is...
+104.2 107.0|Mother...
+134.0 136.6|What is it that you want?
+140.3 141.5|That earring.
+142.7 145.0|And your life.
+146.4 148.7|I can't die yet!
+#MOV_204
+210.0 211.2|Why?
+#MOV_206
+187.7 189.4|Go!

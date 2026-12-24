@@ -1,0 +1,252 @@
+; P file idx = profile, M file idx.. = mail (w: white / y: yellow), S file idx.. = item specs, C file idx = clone chart
+@P ID01 1 | Atsuko Kawada
+From the Area E orphanage
+Parents unknown
+Won five events at the Area E track and field championships
+Currently in training at the Area E POLICE CENTER
+@M ID01 2 3 | Jan. 8, 2019  8:20 AM   With: Akira Tono
+y I'm sorry I can't see you off...
+w Don't be. You've got your interview at the POLICE CENTER today. I'm the one who's sorry, not being there with you...
+y No, no... But are you really going to be all right?
+w I'll be fine. Somebody from JBS is meeting me at Area A Station.
+w And I hear my place there is a lot nicer than the old one...
+y Promise me! Promise you won't do anything dangerous.
+w All right. Well, it's time for my train.
+y Take care.
+w Yeah. I'm off.
+@M ID01 4 5 | Dec. 24, 2019  1:15 PM   With: Akira Tono
+w Sorry we can't even spend Christmas together...
+y No, as long as you're safe, Akira, that's enough for me. I'm spending tonight with the girls from the POLICE CENTER.
+w I'll make sure that we're together on your birthday, on January 7.
+y Really?
+w I know! Why don't you come to Area A?
+y To Area A...
+w You've never been here, have you? Let's celebrate your birthday at my new place, just like a year ago. I'll cook for you again!
+y ...All right. I will.
+@M ID01 6 7 | Jan. 6, 2020  9:30 PM   With: Akira Tono
+w Atsuko, I suddenly have to go to Area D tomorrow.
+y To Area D...?
+w Somebody there says they saw Yoko Onda, the mastermind of the case 17 years ago.
+y Oh... Then tomorrow is...
+w It's all right! I'll be back in Area A by the evening, so let's meet at 6 in front of Area A Station.
+y Are you sure?
+w I'm sure. I promise.
+y You'd better! It's been a whole year!
+w I'm sorry. It's all because of me being selfish...
+y No, it's fine. Six o'clock. Don't forget!
+w Right. I can't wait.
+@S ID02 0 1 | PEEP NECK
+Sensor	CCD2 type
+Runtime	48 hours fully charged
+Features	Powerful infrared link to all kinds of devices
+~
+"A highly portable digital video camera worn as a pendant. Sending its footage by infrared, it can record and save everything around you at all times. The unit is extremely light, and will fit into any accessory of the right size, such as your favorite earrings or pierced studs. It will be a great help when you suddenly need to film something."
+@S ID03 0 1 | SPEAKY
+Size	W:142 D:73 H:28
+Weight	140 g
+CPU	TRM320
+Input	Data card, IR, network
+~
+"Its body is made of new ceramics, very light yet strong. A single button switches between everything from browsing data to communication. The OS comes with an assistant function, and data set by the user can be received automatically at all times. Supports automatic voice input in English, French, German, Italian, Chinese and Japanese."
+@P ID04 1 2 | Hidetaka Sugita
+Mayor of Area A as of January 7, 2020
+Graduated in sociology from Gyosei University
+Ran for the Area A council in 2003 with the backing of Venture Finance, and won
+Rose from deputy mayor to acting mayor of Area A in 2003
+Total assets: 5.3 billion yen
+Criminal record: none
+Awards: Urban Peace Merit Award
+Qualifications: accountant
+Remarks: Since 2012 the personal accounts of his wife, brothers and relatives have grown abnormally. The Board of Audit has been asked to investigate. Communications with the president of the major company Burly Construction, thought to be involved, are recorded here.
+@M ID04 3 | Sep. 11, 2019  2:12 AM   With: Keita Morimoto
+w Please, no more. I can't go on paying Polly's. It doesn't even add up in the books.
+y Then send me 200 million as a political donation. I pay it to my brother's office as expenses, and from there 100 million goes to Polly's... It's just a political donation.
+w I paid you last month! Are you asking for another one?
+@S ID06 0 1 | PH-M9-DOL
+Full name	PHROBIS-M9-DOLPHIN
+Length	274 mm
+Weight	1070 g
+Caliber	9 mm x 19
+Fitted	Laser sight, suppressor
+~
+Developed by PHROBIS from the M9, the official military pistol, as a 9 mm-only model with a reinforced action. It is made entirely of special stainless steel. A slide of ample strength and a suppressor, to keep the muzzle from climbing in rapid fire, are fitted. A version with full-auto fire also exists for special forces.
+@S ID10 0 1 | Navigator-L1
+Size	W:174 D:105 H:32
+Weight	380 g
+CPU	TRM180
+Input	Data card, IR, network
+~
+"A body of very strong ceramics. It uses a new input method in which a thumb button switches between everything from browsing data to communication, but it was dropped from later models as awkward to use. A first-generation assistant is an option for the OS, and data set by the user can be received automatically at all times. The first to support automatic voice input, though in Japanese only."
+@P ID11_1 1 | Keita Morimoto
+From the Area A orphanage
+Special director of Emperor Trading
+Total assets: 43 million yen
+Criminal record: none.  Awards: none.
+Qualifications: firearms and explosives handler
+@M ID11_1 2 | Jan. 7, 2020  7:40 PM   With: The President
+y Reporting. We have abducted and killed Hidetaka Sugita, mayor of Area A.
+w Good. The target to take the blame has been chosen, too. ID number F43168801, a woman named Atsuko Kawada.
+@M ID11_1 3 | Jan. 7, 2020  7:50 PM   With: The President
+y Reporting. Using footage of Akira Tono, we have lured the target, Atsuko Kawada, to the Hotel Listel.
+@M ID11_1 4 5 | Jan. 7, 2020  9:35 PM  With: A POLICE Commissioner
+y You had the killer cornered, and you let Atsuko Kawada get away...?! What are the POLICE doing?! Call in support from the other areas and tighten the pursuit!
+w But that's impossible. We can't ignore area jurisdiction.
+y Oh, really? Then Emperor Trading will stop selling weapons to the POLICE of Area A, and to no one else.
+w That would put us in trouble. Since your company took over the entire market, all the other arms makers have gone under. Our weapons must not be cut off when no other POLICE's are.
+y Then do whatever it takes to tighten the pursuit! And arrest Atsuko Kawada, without fail!
+@C ID11_2 0 | A CR976|185 cm|78 kg|5000|68|B|A
+@C ID11_2 1 | B A|A|A|153|B|A|B|A
+@C ID11_2 2 | D A|A|C|A|A|5|2
+@C ID11_2 3 | K Managing firearms, making bombs|However, his high defiance is a slight problem|3
+@C ID11_2 4 | S Keita Morimoto|CR976|Feb. 7, 1988|91.381%|N|Keizou Morimoto|Physicist, chemist|Oct. 3, 1986|D
+@C ID11_2 5 | S Keiichi Morimoto|CR977|Feb. 8, 1988|93.441%|N|Keizou Morimoto|Physicist, chemist|Oct. 3, 1986|D
+@C ID11_2 6 | S Kei Morimoto|CR978|Feb. 7, 1988|93.362%|NH|Keizou Morimoto|Physicist, chemist|Oct. 3, 1986|
+@C ID11_2 7 | E
+@P ID201_1 2 | Ryuichi Takase
+From the Area B orphanage. Branch manager, Central Ace Bank
+Special adviser to Venture Finance, an investment company that aims to nurture emerging businesses
+Total assets: 4.3 billion yen
+Criminal record: none.  Awards: none.
+Qualifications: special accountant, special tax accountant, doctor of economics
+@M ID201_1 3 4 | Dec. 24, 2016  8:30 PM   With: The President
+w We need to invest far more in welfare. At this rate, citizens will come to resent the present surveillance setup more and more. That must be kept down!
+y Understood. Nearly all of this city's leading companies were raised on our money. I'll put pressure on each of them, and on Emperor Trading's arms subcontractors, to come up with the funds.
+w I'm counting on you... And don't forget: your Venture Finance is the keystone of this system!
+@M ID201_1 5 | Jan. 7, 2020  9:30 PM   With: The President
+y Reporting. We have killed Kuniaki Ota, mayor of Area B.
+@M ID201_1 6 | Jan. 7, 2020  10:06 PM   With: The President
+w New orders. The target, ID number F43168801, has taken refuge at Akira Tono's home. Catch her, whatever it takes!
+y Understood!
+@C ID201_2 0 | A CR1015|183 cm|80 kg|5500|58|B|A
+@C ID201_2 1 | B A|A|A|153|B|A|B|A
+@C ID201_2 2 | D A|A|B|B|B|2|5
+@C ID201_2 3 | K Economics, finance, asset management|However, his emotional control is a problem|2
+@C ID201_2 4 | S Ryuichi Takase|CR1015|Aug. 17, 1991|95.234%|N|Ryuzou Takase|Economist|June 13, 1990|D
+@C ID201_2 5 | S Ryuji Takase|CR1016|Aug. 18, 1991|95.681%|N|Ryuzou Takase|Economist|June 13, 1990|D
+@P ID203_1 2 | Rina Kamiya
+From the Area C orphanage
+Special adviser to the General Welfare Hospital
+Total assets: 100 million yen
+Criminal record: none.  Awards: none.
+Qualifications: physician, psychiatrist, shiatsu and manual therapist, psychological counselor, brainwasher, adviser on religious problems
+@M ID203_1 3 4 | Jan. 7, 2017  10:06 PM   With: The President
+y To neutralize the citizens' resentment of today's society of video surveillance, I believe that we need a new facility.
+w Is the hospital not enough?
+y I'm afraid that psychiatry alone can't contain the stress citizens feel at being watched. Against camera phobia, rather than easing fear with the usual drugs and counseling, I think it more effective to create new values that turn being watched into a joy.
+w And what is this new facility?
+y A new kind of sex industry... Teach people to find pleasure in being seen, being peeped at, being watched, being bound, and everything is solved.
+w I see... I'll have Venture Finance send you the funds.
+@M ID203_1 5 | Jan. 7, 2020  8:30 PM   With: The President
+y Reporting. We have killed Chizuko Chono, mayor of Area C.
+@M ID203_1 6 | Jan. 8, 2020  12:08 PM   With: The President
+w New orders. The target, ID number F43168801, has escaped from Akira Tono's home. Catch her, whatever it takes! And get those earrings from her!
+y Understood!
+@C ID203_2 0 | A CR1024|170 cm|58 kg|4200|62|B|A
+@C ID203_2 1 | B B|B|A|153|A|B|B|B
+@C ID203_2 2 | D A|A|B|B|B|2|5
+@C ID203_2 3 | K Psychiatry, religion|However, her obedience is a problem|2
+@C ID203_2 4 | S Rina Kamiya|CR1024|Oct. 1, 1992|96.554%|N|Rieko Kamiya|Psychologist, doctor|Apr. 6, 1990|D
+@C ID203_2 5 | S Rena Kamiya|CR1025|Oct. 3, 1991|96.987%|N|Rieko Kamiya|Psychologist, doctor|Apr. 6, 1990|D
+@P ID204_1 1 | Hiroki Nakae
+From the Area D orphanage
+Auditor of the Biochemical Research Institute
+Total assets: 2.8 billion yen
+Criminal record: none.  Awards: none.
+Qualifications: physician, artificial insemination technician, biomedical scientist, doctor of biochemistry
+@M ID204_1 2 3 | Dec. 31, 2019  8:32 PM   With: The President
+y Reporting. It is 10 years since we began the experiment on specimen number CR2020. Today the observation stage ended, and it is now a perfect specimen.
+w I see... At last... We've done it... At last...
+y Congratulations.
+w It's too early to celebrate... I'm about to give the orders for a new plan. All of you, wait to hear from Shirou Himeno.
+y Understood.
+@M ID204_1 4 | Jan. 7, 2020  9:25 PM   With: The President
+y Reporting. We have killed Daiichi Dojima, mayor of Area D.
+@M ID204_1 5 6 | Jan. 7, 2020  4:13 AM   With: The President
+y Reporting on the target, F43168801, Atsuko Kawada. Her lover, Akira Tono of JBS news, slipped into Area A a year ago to investigate the case of 17 years ago. As it happens, I became his friend half a year ago, and have been watching him. We should not let such a chance go by.
+w I see... For now, the plan is for Morimoto to lure the target to Hotel X. Handle the hotel's security system as arranged.
+y Understood.
+@M ID204_1 7 8 | Jan. 8, 2020  9:45 PM   With: The President
+w New orders. The target, F43168801, has escaped from the stadium. Catch her, whatever it takes! And this time, get those earrings!
+y Please don't worry. Akira Tono has just called me: the target is on her way to this mansion. Better still, Akira Tono and Yoko Onda are heading here too. Now we can get Onda's earring and Kawada's earring at the same time. It should all be settled here.
+w I'm counting on you...
+@C ID204_2 0 | A CR1044|171 cm|63 kg|3200|65|B|B
+@C ID204_2 1 | B C|C|C|165|A|A|A|A
+@C ID204_2 2 | D A|A|C|A|D|18|4
+@C ID204_2 3 | K Biochemistry|However, he is often ill and his immune system is a problem|4
+@C ID204_2 4 | S Hiroki Nakae|CR1044|Nov. 3, 1995|98.671%||Hirokazu Nakae|Chemist, biologist|Aug. 15, 1994|D
+@C ID204_2 5 | S Satoshi Nakae|CR1045|Nov. 4, 1995|98.581%||Hirokazu Nakae|Chemist, biologist|Aug. 15, 1994|D
+@C ID204_2 6 | S Hiromi Nakae|CR1046|Nov. 5, 1995|98.871%||Hirokazu Nakae|Chemist, biologist|Aug. 15, 1994|D
+@C ID204_2 7 | S Hiroshi Nakae|CR1047|Nov. 6, 1995|98.981%||Hirokazu Nakae|Chemist, biologist|Aug. 15, 1994|D
+@P ID205 1 | Ryou Urata
+President and representative director of the Security Company
+Auditor of the Biochemical Research Institute
+Total assets: 12.6 billion yen
+Criminal record: none
+Awards: many
+@M ID205 2 | Jan. 6, 2003  10:12 PM   With: Z
+y ...This is my last request.
+y Won't you reconsider, just once more...?
+w .....
+y Now that it has been lost, what meaning can this plan possibly have...?
+w .....
+@P ID301_1 1 | Shirou Himeno
+From the Area E orphanage
+Officer of the Area E Self-Defense Forces
+Total assets: 900 million yen.  Criminal record: none.  Awards: none.
+Qualifications: special-class soldier, 5th dan karate, 4th dan judo, expert in many other martial arts such as sambo
+@M ID301_1 2 | Jan. 1, 2020  8:16 PM   With: The President
+w CR2020 is complete... Go over the tactics for the operation once more, and then put it into action. The day is January 7 of this year, when the Five-Area Security Summit is held...
+y Understood!
+@M ID301_1 3 | Jan. 6, 2020  10:46 PM   With: The President
+y Reporting.
+y Final check. Everything is ready for the operation. CR976, 1015, 1024 and 1044 have all been given their orders.
+@M ID301_1 4 | Jan. 7, 2020  9:36 PM   With: The President
+y Reporting. We have killed Etsushi Ejima, mayor of Area E.
+@M ID301_1 5 | Jan. 7, 2020  11:22 PM   With: The President
+y Reporting. The mystery woman who helped Atsuko Kawada to escape is indeed Yoko Onda, the target of 17 years ago. The prison warden of the time has confessed that he let Onda go for money and executed a double.
+w What?! ...All right. Kill the former warden at once!
+y Understood.
+@M ID301_1 6 | Jan. 9, 2020  5:40 PM   With: The President
+w Atsuko Kawada has escaped from Hiroki Nakae's home. Catch her, whatever it takes! And get the program back!
+y Please don't worry. I will not fail. And should the worst happen, I have made sure that no harm can come to you or to CR2020.
+w I'm counting on you!
+@C ID301_2 0 | A CR1098|188 cm|95 kg|5800|62|B|A
+@C ID301_2 1 | B A|A|A|165|B|B|A|A
+@C ID301_2 2 | D A|D|C|A|D|8|2
+@C ID301_2 3 | K Hand-to-hand combat|However, he is very violent and his emotional control is a problem|2
+@C ID301_2 4 | S Shirou Himeno|CR1098|Aug. 8, 1990|99.31%||Ryuji Otomo|Soldier|Feb. 8, 1988|D
+@C ID301_2 5 | S Shinichi Himeno|CR1099|Aug. 12, 1990|99.81%||Ryuji Otomo|Soldier|Feb. 8, 1988|D
+@S ID303 0 1 | GEAR BOMB
+Length	135 mm
+Weight	180 g
+Type	Hand grenade
+~
+A conventional hand grenade with a rotary timer that can easily be set to anything from 10 to 3600 seconds. Its safety design is also excellent: as long as a certain pressure, about that of a light grip, is on the body, it will not explode. It has a push button: one push starts it and a double push stops it.
+@S ID304 0 1 | W EDGE
+Length	233 mm
+Weight	580 g
+Blade	115 mm
+Type	Knife
+~
+The blade is made of special Cowry-X steel, and natural rubber is inlaid between grips of the same material. It is a knife of high survival ability for all kinds of uses. The two edges that give it its name are a blade mainly for cutting flesh and bone, and a diamond edge that will cut even metals and alloys.
+@S ID305 0 | M72A2 LAW ROCKET LAUNCHER
+Length	770 mm
+Weight	2360 g
+Caliber	66 mm
+Type	Rocket launcher
+~
+Developed for use against tanks at close range, this rocket launcher is hugely powerful in street fighting. It is the LAW (Light Antitank Weapon), easy to handle and highly reliable.
+@S ID306 0 1 | POLICE MICRO UZI
+Length	440 mm
+Weight	3700 g
+Caliber	9 mm
+Type	QUCi 6min
+~
+A domestic dead copy of the Uzi submachine gun from the Middle East. The MP5 series has taken its place as the leading SMG, but it is so tough and its simple structure so easy to maintain that it has spawned many clones. Although it uses a simple open bolt, its rate of fire is held to about 600 rounds a minute, so it is easy to control.
+@S ID307 0 | 44 POLICE SPECIAL
+Length	252 mm
+Weight	980 g
+Caliber	14 mm
+Type	Rotary bolt operated
+~
+A firearm produced domestically on the basis of the Desert Eagle, to suit the Police Special round, a light-load .44 Magnum developed for the home market.

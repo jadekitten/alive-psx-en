@@ -1,0 +1,62 @@
+#HELP1
+9.3 12.9|Seamless live footage, / and the tension of playing it in real time.
+13.0 16.9|Controls so simple, in so many styles of play, / that you soon feel what Atsuko feels.
+17.0 19.6|Can you save Atsuko?
+21.2 22.4|Mode Selection.
+23.4 27.6|When Atsuko must make a decision, / three panels appear at the bottom of the screen.
+27.9 30.5|ACTIVE: a bold, direct action.
+30.6 33.3|CLEVER: a quick-witted, resourceful action.
+33.5 36.4|ESCAPE: a cautious action, or flight.
+36.9 41.8|Choose one with the directional buttons / to decide what Atsuko does next.
+45.2 46.3|Course Timing.
+46.9 49.6|When Atsuko has to dodge in an instant,
+49.6 52.4|arrows spread in four directions / from the center of the screen.
+52.6 56.4|While one of them flashes red, / press the same directional button
+56.4 58.6|and Atsuko escapes the danger.
+60.5 61.7|Shoot Timing.
+62.4 66.3|When Atsuko takes aim in a gunfight, / a sight appears on the screen.
+66.6 69.2|Press the Circle button / while it is locked on in red,
+69.2 71.9|and Atsuko fires and brings her enemy down.
+74.7 75.9|Course Selection.
+76.4 81.5|When Atsuko must choose which way to go, / arrows appear at the bottom of the screen.
+81.8 86.0|Pick an arrow, / and Atsuko heads in that direction.
+87.0 88.1|Multi Selection.
+88.1 91.4|The screen splits up and shows / several videos at once.
+91.4 97.2|Use the arrows to pick one of the videos playing, / and decide exactly what Atsuko will do.
+97.5 99.8|The PDA: Personal Digital Assistant.
+99.8 104.2|Here you can talk to people, read news, / look at items and maps -
+104.2 109.2|and play a game in which you hack into cyberspace / and break through the enemy's security.
+109.2 111.9|Survive, and solve every mystery.
+111.9 115.7|Will you live to see the ending with Atsuko?
+#OPEN1
+1.6 3.7|The year is 2003.
+5.5 11.7|Crime was rampant. Terrorists bombed the / Conference Hall while five mayors were meeting.
+12.1 17.4|But thanks to the Security Company's cameras, / the culprits were rounded up days later.
+18.6 24.5|The council then approved a Security Monitoring / System run by the police and the Security Company.
+24.9 28.1|The data of every citizen / came to be managed by ID.
+29.1 34.0|Camera-carrying Floating Rats, called "informers," / fly all over the city.
+34.0 38.0|There are checkpoints at all times / on the main roads linking the five areas.
+38.9 41.3|Daily life is protected / by the safety system.
+41.3 45.1|But any freedom that goes beyond its limits / is never allowed.
+47.2 49.9|That was how the present order began.
+#OPEN2
+6.0 9.0|ID number F43168801.
+9.0 15.6|Resident of Area E. / Atsuko Kawada, age 20. Confirmed.
+#OPEN3
+7.0 8.9|[JBS PRESS - Akira Tono]
+13.9 20.6|An up train exploded on City Rail Line 3. / All of Line 3 is now closed.
+22.1 28.5|The Security Company's video shows / that it was up train No. 251 on Line 3.
+28.5 34.7|Near the surface exit in Area A, Block 8, / the first car exploded with a tremendous roar
+35.6 36.6|and the train made an emergency stop.
+37.6 38.3|Akira!
+44.2 47.7|I'm all right. Just our luck. / And on your birthday, too.
+48.7 50.8|I thought I'd finally see you / after a whole year...
+#OPEN4
+17.0 20.5|[I HAVE CHOSEN YOU]
+59.1 60.5|Someone is following me.
+69.0 70.1|I don't see anyone there.
+70.7 71.5|But that can't be...
+71.6 75.4|What the Security Company's surveillance / cameras show is the truth.
+76.6 79.6|Please send us video data / of the suspicious person.
+102.4 103.4|Akira?
+104.4 106.4|Come to the Hotel Listel.

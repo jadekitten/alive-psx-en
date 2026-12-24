@@ -1,0 +1,11 @@
+# game data and build output never belong in this repo
+orig/
+build/
+pngE/
+English/
+sym.json
+__pycache__/
+*.bin
+*.chd
+*.iso
+*.zip

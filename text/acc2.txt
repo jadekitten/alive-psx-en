@@ -1,0 +1,342 @@
+; DATA/ACCESS2
+2|SIGNAL
+6|Their signal is too weak. / Please call again in a while.
+9|Akira Tono
+10|Police Center
+11|Hotel Front Desk
+12|Police
+13|Orphanage
+14|I decoded the secret data of the man who attacked me. / His name's Keita Morimoto, of Emperor Trading.
+15|So he's the one who killed the Area A mayor. / Emperor Trading hires a lot of retired police officials. There've long been rumors of shady ties.
+16|But there's somebody above him, "the President." Akira, can you look into the head of Emperor Trading?
+17|Got it! I'll try JBS's news network.
+18|I got a new PDA in Electric Town. / I don't think they can tap my ID anymore.
+19|Good. But are you all right? You look pale...
+20|The man from the hotel attacked me again.
+21|The man who attacked you at the hotel?
+22|Yes. I was copying the Decoder Card's data to my new PDA in Electric Town when a boy snatched it...
+23|A boy...!
+24|I chased him and got the PDA back, but... / then that man came charging at us in a truck.
+25|I see. Now you're the killer, you're no use to them...
+26|...
+27|Are you hurt? You weren't hurt, were you?
+28|It's nothing. There's something else on my mind.
+29|Something on your mind?
+30|The man from the hotel attacked me there, too.
+31|What?! Are you okay? You're not hurt?
+32|I'm fine, don't worry. It's just...
+33|Just what...?
+34|I copied his ID data, and underneath the secret data there are three more sets of data.
+35|More data?
+36|It said... "Original Data." Does that mean anything?
+37|It's probably expanded memory, but...
+38|...You were attacked again?
+39|...Akira, I can't take this... / If this goes on, I'll...
+40|Stay with me, Atsuko! Are you hurt? Are you all right?
+41|...I shot this man... again and again... / But every time I shot him, he got back up... / So I... So I...
+42|Okay! Okay, I understand. Just calm down, Atsuko.
+43|.....
+44|Listen, Atsuko. You haven't done anything wrong. / It's kill or be killed. Isn't it...?
+45|.....
+46|Whether you like it or not, / shooting back is the only way you can stay safe. / There's no other choice!
+47|...Akira... Am I a murderer?
+48|If you were shooting because you wanted to, yes.
+49|.....
+50|But that's not it! You know it's not! / All you did was come to Area A to see me.
+51|.....
+52|I was finally going to see you after a year... / Why... Why did this have to happen...?
+53|...Akira...
+54|...Please, come here soon. I can't stand it.
+55|I'm sorry. It took me a while to lose those men. / I don't think I can get there before morning.
+56|I can't stay in this room one second longer!
+57|Calm down, Atsuko... / First, wash off all that blood.
+58|...Okay...
+59|Then get out of that room as soon as you can. / It'll be dawn soon. / Once it's light, it'll be harder to leave.
+60|......
+61|Do you understand, Atsuko?
+62|...Yes.
+63|Then hurry and get ready.
+64|I'm sorry, Akira... I only think about myself...
+65|...It's okay. Anyone would.
+66|By the way, I heard gunshots while we were talking... / Were they after you, too?
+67|Yeah... Some man I don't know opened fire on me.
+68|Were you hit?!
+69|He only broke my PDA. / I just bought a new one in Electric Town.
+70|Why would anyone want to attack you, Akira?
+71|I couldn't see his face, but... it may have something to do with what happened 17 years ago...
+72|If the killer from 17 years ago is behind this too, then whoever killed the mayor and framed me...
+73|It's probably the same man!
+74|!!!
+75|I'll find the one pulling the strings, whatever it takes.
+76|You just get out of there as fast as you can!
+77|I'm sorry... You got dragged into this because of me...
+78|That's not true. It's because I asked you to come here... It's my fault you got caught up in all this... / I'm the one who should apologize...
+79|Oh, I've read that last man's secret data. / The one who attacked me here is Ryuichi Takase of Venture Finance... He killed the Area B mayor, too. / And he also takes orders from "the President"!
+80|I see... I'll check Venture's president just in case, but it looks as if "the President" runs some other company altogether.
+81|And I found some strange data. / When I loaded the two men's IDs, there was a button for "Original Data" besides the private secret data.
+82|Original Data... Have you looked at it?
+83|Be careful. The police will be after you now, too.
+84|I'll be fine! / Just worry about yourself! / The police are bound to search my place first. / Get out of there, quickly!
+85|Before that, I found some data that bothers me. / When I loaded the two men's IDs, a button for "Original Data" appeared besides the private secret data.
+86|Original Data... Have you looked at it?
+87|Yes, I have. / In Original Data 1, Keita Morimoto is listed as Keizou Morimoto, and Ryuichi Takase as Ryuzou Takase... And it says... they both died on January 11, 2003.
+88|January 11, 2003...? / That's the day Yoko Onda was arrested, 17 years ago!
+89|That's not all! / For me, too, January 11, 2003 is...
+90|...That's right! / It's the day you were taken in at our orphanage!
+91|The day they died, Yoko Onda was arrested and I was left at the orphanage... It can't be chance.
+92|It looks like there's a reason you got caught up in all this... / Anyway, now that I'm a wanted man, the police will be rushing to that apartment, too.
+93|Get out of there, fast!
+94|...Okay! You be careful, too.
+95|You too, Atsuko...
+96|No, I haven't yet.
+97|Check it right away! / Why did we get mixed up in all this? / Our enemies' data is the only lead we have!
+98|Okay! I will.
+99|But I don't think they put me on the wanted list just because I was helping you escape!
+100|...Then why...?
+101|Maybe it's because of what I was investigating... / I think it all goes back to that case 17 years ago. / The murder of the five area mayors... / I'd been to Area D looking for someone who saw Yoko Onda, and somebody blew up my train on the way back.
+102|Yes...
+103|That case 17 years ago... Yoko Onda... / It has to be connected to all this.
+104|So Yoko Onda really is alive...
+105|Probably... If we could just meet Yoko Onda, it would solve everything! Anyway, now that I'm a wanted man, the police will be rushing to that apartment, too. / Get out of there, fast!
+106|...Okay! You be careful, too.
+107|You too, Atsuko...
+108|I'm sorry... You got dragged into this because of me...
+109|That's not true. It's because I asked you to come here... It's my fault you got caught up in all this. / I'm the one who should apologize...
+110|Don't say that...
+111|That's it! Have you checked that man's ID data?
+112|No, I haven't yet.
+113|Check it right away! / Why did we get mixed up in all this? / Our enemies' data is the only lead we have!
+114|Okay! I will.
+115|But I don't think they put me on the wanted list just because I was helping you escape!
+116|...Then why...?
+117|Maybe it's because of what I was investigating... I think it all goes back to that case 17 years ago.
+118|The murder of the five area mayors...
+119|I was in Area D, looking for someone who saw Yoko Onda. On the way back, my train was blown up.
+120|Yes...
+121|That case 17 years ago... Yoko Onda... / It has to be connected to all this.
+122|So Yoko Onda really is alive...
+123|Yoko Onda must be alive, and if we could meet her, it would solve everything! Anyway, now that I'm a wanted man, the police will be rushing to that apartment, too. / Get out of there, fast! / I'll find Yoko Onda and head your way!
+124|...Okay! Please, be very careful.
+125|...You too, Atsuko.
+126|Yoko Onda... That's right, you went to Area D to look for someone who'd seen her.
+127|On January 11, 2003, Yoko Onda was arrested for murdering the five area mayors.
+128|January 11...! / January 11, 2003 is the day I met you...
+129|The day we met... That's right! / It's the day you were taken in at our orphanage!
+130|Yoko Onda was arrested on the very same day I was left at the orphanage...
+131|Maybe you and Yoko Onda are connected somehow...
+132|Is Yoko Onda really alive?
+133|She must be... If we could just meet her... / Anyway, now that I'm a wanted man, the police will be rushing to that apartment, too. / Get out of there, fast!
+134|I'll find Yoko Onda and head your way!
+135|...Okay! Please, be very careful.
+136|You too, Atsuko...
+137|Atsuko Kawada, isn't it?! / Where are you hiding?! This is the Police Commissioner.
+138|The Commissioner?
+139|Under my command, the entire police force is hunting for you and Akira Tono! There's nowhere left to run!
+140|Why would the Commissioner himself...?!
+141|...What are you talking about? / It only shows how dangerous you two are!
+142|I've heard the Commissioner has a special police unit that answers only to him... You couldn't have...
+143|You know who really did it, don't you...?
+144|Who really did it...? / You did. That has already been proven.
+145|How? All you have on me is circumstantial evidence!
+146|Circumstantial? What about that footage?! The camera caught you pumping bullets into Mayor A!
+147|You mean to kill Akira and me, don't you?
+148|How perceptive... One more reason to kill you.
+149|You'll murder us and pin everything on us...
+150|Atsuko Kawada, it's better to kill a murderer than to catch one. Even if it's the wrong one...
+151|What about an investigation?! What about a trial?!
+152|Ever since the Security Monitoring System, criminals have been exposed to the world before they're ever caught. / Just like you in that footage.
+153|That footage is nothing but a fake!
+154|What?! Footage is everything! / Countless cameras keep crime down and provide the evidence. Footage is the very heart of the Security Monitoring System!
+155|The Security Monitoring System?! Don't make me laugh! / That system is 17 years old. With today's technology, anybody could fake footage like that!
+156|Atsuko Kawada, you're a little too clever. But soon you'll be on your knees before me... / My men have you completely surrounded.
+157|Wait! I'm not finished with you!
+158|You coward! Is that how the police do things?!
+159|Ah, yes, you were going to be a police officer... / Sadly, Atsuko Kawada, this is reality. / People don't want the truth... Give them a sacrifice to prove that their safe little lives are protected, and they're happy.
+160|I...
+161|......
+162|I'm going to get away... / and I'm going to expose the truth!
+163|Such spirit. But this is as far as it goes. / My men have you completely surrounded.
+164|Wait! I'm not finished with you!
+165|All of JBS News's footage is stored here. / I came to check the footage from 17 years ago, but... / She was in the footage you sent me earlier! It's her!
+166|Her? Who...?
+167|Yoko Onda! The woman who's supposed to be dead!
+168|In that footage?!
+169|...So she was alive all along... / When that truck came at you, / she was there, aiming a gun at it. It's in the footage.
+170|But why would she...?
+171|I don't know... But she must have realized... / that just as the news suggests, the real killer / is the same one as 17 years ago... / So she couldn't stand by and not help you...
+172|Just for that...? / Would she take such a risk just for that?
+173|I can't think of any other reason... / Go ahead to Hiroki's place and wait there.
+174|What do you mean?!
+175|I'm going to look for Yoko Onda. / She knows the truth about what happened 17 years ago. / I have a feeling... If we ask her, / I'm sure we'll learn the truth behind all this, too.
+176|But...
+177|They were looking for Yoko Onda, too... / When I started searching for proof that she's alive, / they attacked me! / That escape must have told them Yoko is alive, / and now they're looking for her, too... to kill her.
+178|Maybe... that card...
+179|What card?
+180|The Decoder Card I got in Electric Town.
+181|What about it?
+182|Maybe it came from Yoko Onda...
+183|Why would she give it to you...?
+184|I wonder why...
+185|This is only a guess, but... / she must have got hold of something that exposes the real killer who framed her 17 years ago... / So they needed to kill her...
+186|Don't do it!... They'll attack you again!
+187|I have to find her before they kill her... / Without Yoko Onda, we can't prove you're innocent!
+188|.....
+189|It'll be all right... I promise I'll bring Yoko Onda to you, whatever happens.
+190|.....
+191|Maybe... / Maybe she wants me to find the killer from 17 years ago.
+192|Why you...?
+193|I don't know... But why else would she risk her life to help me?!
+194|.....
+195|This has to be connected somehow to what happened 17 years ago.
+196|All right! I'll find Yoko Onda... / I have a feeling she's the one person we can trust.
+197|Okay...
+198|I don't know. It's just a feeling I have.
+199|This is only a guess, but... / she must have got hold of something that exposes the real killer who framed her 17 years ago... / So they needed to kill her...
+200|Don't do it!... They'll attack you again!
+201|I have to find her before they kill her... / Without Yoko Onda, we can't prove you're innocent!
+202|.....
+203|It'll be all right... I promise I'll bring Yoko Onda to you, whatever happens.
+204|.....
+205|Earrings? Why would they want your earrings?
+206|Maybe my earrings were what they were really after...
+207|Why?
+208|That's what's odd... He said he was sent to save me...
+209|Someone sent him?
+210|He never gave a name. He'd just been ordered to bring me with him... But when I let my guard down, he took the earring right off my ear...
+211|You've had those earrings ever since you came to the orphanage, haven't you...?
+212|Yeah... I don't really remember, but... Mother says I was wearing them when I was three...
+213|But why earrings, of all things?
+214|Is there something about these earrings...?
+215|Think back, to when you came to the orphanage! / Who put those earrings on you?!
+216|.....
+217|Those earrings are tied up with all this somehow! / I'm sure they're the reason you were targeted!
+218|...Faintly...
+219|Faintly...?
+220|All I faintly remember is... a freezing cold morning... / Red... red lights, spinning round and round...
+221|...Red lights?
+222|Yes... So many red lights, all spinning... And I... / I just stood there, watching them...
+223|.....
+224|........It's no use... I can't remember...
+225|Atsuko...!
+226|Maybe he needed some proof that he'd met me...
+227|Then he could have just filmed you.
+228|...So it was...
+229|Yeah... He was after your earrings.
+230|...Is it somebody who knows me?
+231|If they ordered him to bring you in, probably.
+232|Somebody who knows my past...
+233|And somebody who needs those earrings... / Can you think of anyone?
+234|...No, I can't.
+235|Do you remember coming here 17 years ago?
+236|.....
+237|Something must have happened!
+238|I don't want to remember. / No matter how much I do, it won't change the fact that I was abandoned...
+239|Atsuko... Atsuko, hold on a second...
+240|But why would Yoko Onda send a message...?
+241|I don't know, but she really is alive! / She says she wants to save you...
+242|To save me...? It could be a trap!
+243|...True... But we can't just keep running forever!
+244|...Yeah.
+245|If we don't make a move, we'll never learn anything! / Right...?
+246|...I just don't want you to put yourself in danger.
+247|I know! But if she's the real Yoko Onda, she must know the truth. I'll bring her to Hiroki's, I promise.
+248|...Okay... But please, be very careful.
+249|You be careful, too...
+250|When I think back to that day, I feel sad somehow.
+251|Because you were abandoned?
+252|No... Not left behind. More as if something was taken away, right before my eyes... That kind of sadness...
+253|Taken away...?
+254|But I don't remember anything else... / .....
+255|Atsuko... Atsuko, hold on a second...
+256|But why would Yoko Onda send a message...?
+257|I don't know, but she really is alive! / She says she wants to save you...
+258|To save me...? It could be a trap!
+259|...True... But we can't just keep running forever!
+260|...Yeah.
+261|If we don't make a move, we'll never learn anything! / Right...?
+262|...I just don't want you to put yourself in danger.
+263|I know! But if she's the real Yoko Onda, she must know the whole truth. / I'll bring her to Hiroki's place, I promise.
+264|...Okay... But please, be very careful.
+265|You be careful, too...
+266|Atsuko Kawada, where are you?!
+267|Commissioner!
+268|How many officers must you kill to be satisfied?!
+269|Officers?! They're a gang of killers in police uniforms!
+270|...Every citizen in this city wants you dead!
+271|That's a lie! I'll survive, and I'll hunt you down!
+272|Your friends at the Police Center say they'll do anything to help us arrest you. / Some of them even want to join the manhunt!
+273|I see...
+274|Nobody believes you're innocent. / Give up and turn yourself in! / Apart from your accomplice, Akira Tono, there isn't a soul left who believes in you!
+275|You're lying! I trust my friends at the Police Center!
+276|Trust them if you like. / But even your beloved instructor Kataoka has turned over all your records and stated that you were mentally unstable!
+277|You made him say that! I never had any psychological counseling at the Center!
+278|Why, you...! Even your friends... your friends...
+279|Mother... I know Mother believes in me!
+280|Mother? Ah, the head of your old orphanage. / We have a search warrant for the place.
+281|Why?!
+282|The sensors picked something up when we questioned her. / She's definitely hiding something.
+283|Leave Mother out of this. She doesn't know anything.
+284|Then turn yourself in quickly... The longer you run, the more innocent people will suffer... Poor things.
+285|How could you... I'll never forgive you!
+286|EMERGENCY MESSAGE / Hang in there, Atsuko! / We believe in you! / - All the trainees at the Area E Police Center
+287|Everyone! Thank you!
+288|They're jamming us! / I'll arrest every last trainee at that Police Center, too!
+289|Go ahead and try! Arrest all 256 trainees! / The public won't stand for it! Make a scene, and the truth will come straight back to you!
+290|You! Don't think it ends here! I'll wipe you out!
+291|...Akira... Am I a murderer?
+292|If you were shooting because you wanted to, yes.
+293|.....
+294|But that's not it! You know it's not! / All you did was come to Area A to see me.
+295|.....
+296|I was finally going to see you after a year... / Why... Why did this have to happen...?
+297|I'm sorry, Akira... I only think about myself...
+298|...It's okay. Anyone would. / You have to survive, to clear your name. / I promise I'll find out who really did it.
+299|...What about him? Keita Morimoto?
+300|You mean the data you sent with the footage. / Morimoto, the first man to attack you, works for Emperor Trading, but its president has no link to the men who attacked me. / From the public records, he looks clean. / But I do think all this ties back to 17 years ago.
+301|If the killer from 17 years ago is behind this too, then whoever killed the mayor and framed me...
+302|It's probably the same man!
+303|!!!
+304|Anyway, leave the investigating to me, / and get out of there as fast as you can!
+305|You have to survive, to clear your name. / I promise I'll find out who really did it.
+306|...What about him? Keita Morimoto?
+307|You mean the data you sent with the footage. / Morimoto, the first man to attack you, works for Emperor Trading, but its president has no link to the men who attacked me. / From the public records, he looks clean. / But I do think all this ties back to 17 years ago.
+308|If the killer from 17 years ago is behind this too, then whoever killed the mayor and framed me...
+309|It's probably the same man!
+310|!!!
+311|Anyway, leave the investigating to me, / and get out of there as fast as you can!
+312|But... where do I go from here?
+313|I've made one friend since I went undercover.
+314|...A friend?!
+315|Hiroki Nakae! He lost his parents in the case 17 years ago, and now he runs a museum here in Area A.
+316|He lost his parents...
+317|Yeah. He was digging for the truth behind the case long before I was, and we kept bumping into each other wherever I went... We can trust him. / I'll send you a map. Wait there until I come!
+318|...Okay!
+319|I'll call and let him know. Be careful...
+320|...You too.
+321|...Please, come here soon. I can't stand it.
+322|I'm sorry. I had to go the long way to lose those men. / I don't think I can get there before morning.
+323|I can't stay in this room one second longer!
+324|Calm down, Atsuko... / First, wash off all that blood.
+325|...Okay...
+326|Then get out of that room as soon as you can. / It'll be dawn soon. / Once it's light, it'll be harder to leave.
+327|......
+328|Do you understand, Atsuko?
+329|......
+330|Now hurry and get ready.
+331|I decoded my attacker's secret data.||I got a new PDA in Electric Town.
+332|The hotel man attacked me again.||It's nothing. My mind's elsewhere.
+333|...Akira... Am I a murderer?||...Please come soon. I can't bear it.
+334|Oh, I decoded this man's secret data.||Careful. Police will be after you too.
+335|Yes, I have.||No, I haven't yet.
+336|...Then why...?||Yoko Onda... You went to Area D / to find someone who'd seen her.
+337|You know who really did it...?||You mean to kill Akira and me?
+338|That footage is a fake!||Coward! Is that how police behave?!
+339|Just for that...?||Maybe... that card...
+340|I wonder why...||Maybe...
+341|I don't know. It's just a feeling.||Maybe...
+342|Is it something about the earrings?||Maybe he needed proof he met me...
+343|No... I don't want to remember.||Thinking of that day makes me sad.
+344|I don't want to remember.||Thinking of that day makes me sad.
+345|I see...||That's a lie!
+346|I know Mother believes in me!||I trust my Police Center friends!
+347|I'm sorry... I only think of myself...||I can't run anymore. I'll be caught...

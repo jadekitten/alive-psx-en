@@ -1,0 +1,327 @@
+#MOV_301
+80.6 85.0|[MF72-D6309: Security Co. special section. / Clearance TYPE-D. No further details.]
+104.0 108.7|[Ryou Urata: Security Co. special section. / Clearance TYPE-D. No further details.]
+110.0 110.9|Akira.
+111.9 113.1|Do you know Ryou Urata?
+113.6 114.4|Sure I do.
+114.6 116.1|He's the president / of the Security Company.
+116.9 118.2|The Security Company...
+119.4 122.3|The incident 17 years ago, / and this one, too...
+122.9 125.0|The Security Company seems / to be mixed up in it all.
+125.5 128.2|Isn't there some way / to find out about them?
+129.2 131.9|We may be able to get in / from Hiroki's network computer.
+172.2 173.8|We'll have to go to the Security Company.
+175.2 176.2|I want to go.
+176.6 178.0|I want to go there.
+178.5 180.3|There's no telling / what's waiting for us.
+185.5 187.6|There may be things / you'd be better off not knowing.
+206.0 210.2|I want to go there / and learn the truth about me.
+212.0 213.6|I want to know my past.
+241.3 242.3|Are you really sure?
+#MOV_302
+19.2 25.6|Atsuko Kawada, Akira Tono, / you are completely surrounded.
+26.1 29.2|Stop this useless resistance / and come out quietly.
+31.0 32.8|Take up your positions!
+38.7 39.6|Fire!
+74.0 75.0|Why...?
+94.6 97.8|I'll handle it here, you run! Quick!
+155.6 156.2|Akira!
+156.3 157.3|Atsuko!
+158.0 158.6|Are you all right?
+159.4 160.0|I'm fine.
+160.2 161.3|What about you, Akira?
+162.0 162.9|I'm all right.
+163.2 165.8|Hurry to the Security Company / and clear your name.
+166.6 168.0|I'll follow you, I promise.
+171.3 173.4|Stop!
+174.5 175.6|Stop!
+#MOV_303
+21.8 24.6|Atsuko Kawada, confirmed.
+67.0 68.8|I'm not carrying anything.
+69.4 70.6|You're alive?
+71.4 72.1|No.
+72.9 74.0|He died.
+75.0 76.4|Then who are you?
+76.7 77.5|Me?
+80.4 81.5|I'm me.
+82.1 83.9|I'm not the same person as him.
+84.6 86.5|Why do you keep chasing me?
+87.6 88.7|I don't know.
+90.1 92.8|If you want to know, / go to the Security Company.
+95.3 96.6|I need weapons.
+99.4 101.1|Take whatever you like.
+103.6 104.5|Why?
+105.7 107.6|Why are you helping me?
+109.3 111.9|Maybe because I want / to live free, too.
+135.4 136.4|What's wrong?
+138.1 141.6|The Security Company doesn't / forgive traitors.
+142.8 143.9|It never does.
+144.8 145.9|That's all it is.
+153.5 154.6|Hang on!
+156.0 159.1|What are you fighting for?
+161.0 164.3|Right now, I want to know who I am.
+167.4 173.0|I hope you find yourself...
+175.8 176.7|Don't die!
+177.4 178.9|Hold on!
+179.3 181.5|I can't find myself...
+#MOV_304
+79.0 80.2|It's useless.
+164.7 166.4|Stop!
+168.1 169.9|Stop, please!
+173.2 176.2|I can't stop.
+222.6 227.9|[MF72-D6309: Security Co. special section. / Clearance TYPE-D. No further details.]
+#MOV_307
+66.2 70.4|Why... Why won't you believe me?
+72.2 75.3|You killed the five mayors.
+75.8 79.2|I didn't! I didn't do it!
+80.3 82.2|Believe what I'm telling you!
+83.2 86.3|The Security Company's video / is absolutely reliable.
+#MOV_308
+83.1 86.2|Are you Ryou Urata?
+87.6 90.1|Why didn't you wait for me?
+91.8 93.0|Answer me!
+93.9 95.7|Answer me!!
+100.1 101.3|Stop it!
+103.5 105.5|Who are you?
+106.1 107.4|Atsuko Kawada.
+108.1 109.5|Atsuko Kawada.
+109.6 115.5|If that is who you are, you have been / granted the right to use this computer.
+116.6 122.6|To verify your identity, please place your hand / on the scanner at the side of the desk.
+159.6 162.7|You are confirmed to be the same person.
+163.7 165.1|Atsuko Urata.
+165.2 167.6|Father: Ryou Urata.
+167.8 170.0|Mother: Yoko Urata.
+171.5 173.0|No...
+174.4 178.2|No... It's a lie. It's a lie!
+182.1 187.3|Atsuko. This is the truth.
+189.0 191.0|I am your father.
+192.2 195.7|No! I can't believe a lie like that!
+196.0 197.2|It's true.
+198.9 201.0|This is the truth.
+202.0 206.2|Then why didn't you protect me?
+207.4 210.0|Why didn't you protect my mother?
+210.3 214.1|Because I didn't have the courage.
+215.4 216.4|Courage?
+217.2 221.4|Would you load the personal data / you have into that PC?
+223.6 225.1|Please trust me.
+227.1 231.8|I don't want to lie to you any more.
+294.6 297.0|Activate the data / of all five at the same time.
+311.4 315.8|Please insert the access chip.
+327.7 329.1|The earring...
+359.4 361.9|Access chip confirmed.
+366.3 370.2|I am Urata, / president of the Security Company.
+375.5 382.4|I will tell you all the truth / about the murder of these five mayors.
+382.6 384.0|Atsuko...
+#MOV_309
+6.3 10.4|Seventeen years ago, five mayors / steeped in corruption were killed,
+10.5 14.1|and my wife, Yoko, / was sentenced to death.
+16.2 20.8|Yoko's execution had its answer / in five newly elected mayors:
+20.9 25.9|men and women / of spotless integrity.
+28.2 32.8|Thanks to Yoko, / justice returned to the world.
+34.2 38.6|But long years let / Yoko's wish be forgotten,
+38.9 41.4|and corruption ate into the mayors.
+42.0 44.6|They had forgotten Yoko's wish.
+44.7 47.2|I could not forgive the five mayors.
+48.4 51.7|So I staged a diversion,
+53.0 55.4|abducted the five mayors,
+56.6 58.1|and killed them.
+77.4 80.5|Then, to be the culprit in this case,
+80.6 84.1|I picked one woman.
+89.0 89.8|No...
+90.7 94.8|By chance, the one I picked / was Atsuko Kawada.
+97.4 98.4|No...
+99.7 104.6|She was my daughter, / who went missing 17 years ago:
+106.9 109.2|Atsuko Urata.
+113.8 116.6|Then why did Mother...?
+116.7 119.4|I didn't know that Yoko was alive!
+122.5 129.4|Because Yoko had made it possible for us and the / police to set up the safety system in the five areas,
+129.8 136.9|my father, then president of the Security Company, / had her death sentence commuted to life.
+138.2 144.2|You can imagine my shock when / Yoko suddenly appeared before me.
+148.1 149.6|To protect someone...
+152.4 153.9|...means to fight.
+155.6 157.0|Can you tell her the truth?
+157.1 160.7|You can't save Atsuko.
+160.8 163.6|I will save...
+165.6 167.1|...Atsuko.
+170.2 171.4|If only, back then,
+172.7 176.3|I'd had the courage to confess everything,
+179.0 181.2|I wouldn't have had to kill Yoko.
+184.6 185.6|Once again...
+190.0 191.0|once again...
+192.2 195.0|I'm going to leave you all alone.
+196.4 197.8|Forgive me.
+205.3 206.6|Stop!
+207.0 209.8|Father! Don't!
+224.3 228.8|Father! Father!
+229.0 236.0|Father!!
+250.1 251.4|Atsuko!
+#MOV_310
+2.6 6.8|Seventeen years ago, five mayors / steeped in corruption were killed,
+6.9 10.7|and my wife, Yoko, / was sentenced to death.
+12.0 15.1|Yoko's execution had its answer...
+15.2 17.5|This is a fake video that he prepared!
+18.0 19.8|You mustn't believe it!
+23.8 26.2|It wasn't Yoko who killed the mayors.
+26.3 30.8|He hated this dirty world
+30.9 34.3|and wanted to remake it / just as he pleased.
+35.5 38.1|Yoko found out and tried to stop him.
+40.2 43.4|And she came to me for help.
+46.2 51.9|But he controlled everything about me. / There was nothing I could do.
+55.2 58.1|I couldn't protect Yoko from him.
+60.6 61.8|Atsuko.
+63.3 64.0|Yes?
+65.2 69.1|I want you to forgive your father.
+83.8 85.0|Thank you.
+86.7 92.0|Atsuko, so far he has only carried out / Level 1 of his plan.
+92.5 93.6|Level 1?
+94.8 99.8|Before he could move his plan on to Level 2,
+99.9 105.2|the world fell into corruption. / So he tried to start it over again.
+105.5 109.2|I'm the same as Mother was...
+110.9 114.1|The culprit he happened to pick was you.
+116.3 120.4|Atsuko, I want you to stop him.
+121.5 125.7|I can no longer resist his power.
+131.2 135.2|Father... what should I do?
+135.5 138.3|Without the earring that Yoko protected,
+138.4 142.4|he can't move his plan on to Level 2.
+142.8 143.8|The earring?
+144.1 145.2|That's right.
+148.2 152.4|Yoko and I will protect you.
+155.0 157.6|Activate my data card.
+179.2 182.4|Beginning entry to the specified program.
+182.5 185.7|First Project: released.
+186.1 188.9|Second Project: released.
+189.4 191.8|Third Project: released.
+191.9 194.6|Fourth Project: released.
+194.7 198.0|All projects have been released.
+200.0 202.8|Now rewriting the existing program.
+208.4 211.6|The program ran successfully.
+213.4 214.6|The password is
+216.3 219.2|the proof that Yoko and I
+220.5 222.0|have you.
+225.5 228.3|Wait! Who is "he"?
+#MOV_311
+49.1 53.2|Atsuko Kawada, I won't let you / go any further.
+56.3 59.0|Atsuko Kawada, it's over.
+#MOV_312
+69.5 70.8|So you've come.
+72.0 72.8|Zen!
+73.5 74.3|That's right.
+87.6 89.5|Why do you want to kill me?
+90.1 92.2|Because you took my happiness from me.
+92.9 94.5|Your happiness?
+95.3 97.0|What is your happiness?
+99.0 102.5|My father and mother.
+107.4 109.0|It's useless.
+110.6 114.3|I'm not the one / who took your happiness.
+115.2 116.5|What do you mean?
+116.8 118.3|I am Zen...
+119.5 122.1|made from the man / who took your happiness.
+122.9 124.4|Look behind you.
+140.4 141.5|A clone...
+143.2 144.4|Is he dead?
+144.9 147.7|No. He's only sleeping.
+157.0 160.8|I am the third Zen.
+163.0 166.0|You looked rather good on camera.
+180.2 181.6|How did you find out?
+182.7 183.7|Did you know?
+184.2 185.2|It was chance.
+185.6 188.3|I never thought / that Zen's chip would turn up.
+189.0 190.7|Do you want this so much?
+195.3 197.1|These are Zen's brain waves.
+199.1 204.6|Modern science can't tell / what he is saying to me.
+204.8 207.7|So Zen didn't tell you everything / about the plan.
+207.9 211.3|These five areas are only a model district.
+212.7 215.7|Zen's plan is far greater.
+216.6 218.4|Now it will be revealed.
+219.3 220.6|Zen!
+229.8 231.2|Turn this way!
+232.3 234.4|Turn around and look at me!
+236.8 238.0|Very well.
+246.5 251.6|I can only sense people's hearts / through a monitor.
+252.2 256.2|What kind of peace is it that you want?
+256.3 256.9|What?
+257.0 261.3|What kind of peace is it that you want?
+261.7 266.3|Were my father and mother killed / for your delusion?
+266.8 268.0|A delusion, you say?
+269.3 271.4|He was a magnificent pioneer.
+272.4 274.4|People can only lead themselves to ruin.
+274.5 275.9|I don't want to hear it!
+276.8 277.6|What?
+277.7 281.2|I won't be controlled by you!
+282.1 286.5|Don't you understand how precious it is / to carry Zen's blood?
+287.1 288.4|That doesn't matter to me.
+288.5 291.8|Because I am who I am.
+300.8 302.8|Why did you save me?
+305.8 307.0|For this?
+311.9 313.6|Can I trust you?
+317.4 319.6|I'll trust you.
+332.4 333.4|Atsuko!
+339.3 340.9|Give me the chip.
+382.8 385.9|At last, the time has come / for Zen's dream to come true.
+387.6 389.4|Activate the key!
+391.3 392.6|Don't do it!
+404.3 407.6|It is proof that you and I have lived.
+419.7 422.5|Starting the process.
+424.3 428.7|Now activating / Security Monitoring System Level 2.
+430.0 434.0|Recessive genes will be eliminated.
+434.7 437.0|First process complete.
+438.2 440.5|Second process complete.
+444.4 446.9|Third process complete.
+448.3 450.6|Please enter the password.
+450.9 454.6|Level 2 will be complete / as soon as it is entered.
+455.1 456.7|Do you know it?
+460.6 462.9|You know the password, don't you?
+463.6 466.9|I know it. My father told me.
+467.4 468.9|Tell me!
+469.5 473.0|No! I'll never tell you!
+473.2 474.6|Tell me!
+474.8 476.3|No!
+478.1 479.6|In that case...
+483.2 485.1|Tell me!
+488.3 493.9|Wouldn't you like to save a life?
+#MOV_313
+10.9 12.0|That's right.
+13.2 14.7|Goodbye, Atsuko.
+19.1 23.4|I will build a wonderful world. / You'll see.
+28.2 30.0|Father.
+32.8 35.4|Father, you are not right / about everything.
+37.3 42.0|But I love you.
+60.1 64.3|The Level 2 program / has been deleted.
+64.7 67.3|New program confirmed.
+68.4 70.8|Author: Ryou Urata.
+72.7 78.0|Releasing the safety system / of the weapons factory in the building.
+78.1 83.6|Raising the room temperature / of every weapons production line.
+83.9 85.1|Stop!
+85.9 87.4|Make it stop!
+92.6 95.0|I can control everything!
+95.5 99.4|No one can get in my way!
+112.2 113.5|What are you doing?!
+131.2 134.4|People can't control other people!
+148.4 151.2|Room temperature rising.
+151.3 153.4|Warning. Warning.
+153.5 155.9|Critical point will be exceeded.
+156.0 157.2|Akira!
+159.8 161.2|Stop!
+162.6 163.8|Make it stop!
+164.3 165.8|I am here!
+169.8 173.2|Explosion confirmed. / Explosion confirmed.
+173.4 178.1|Danger of chain explosions. / Please evacuate immediately.
+178.3 179.4|Run!
+179.7 184.2|Danger of chain explosions. / Please evacuate immediately.
+184.4 186.2|I am Zen!
+217.7 220.5|I can control everything!
+220.8 223.6|No one can get in my way!
+240.2 241.6|I'm sorry.
+248.4 250.6|Who am I?
+257.3 258.9|You are Rei.
+259.5 261.2|Rei?
+262.4 266.0|Yes. That's your name.
+266.2 268.0|Rei.
+277.9 280.4|Today is the beginning.
+#MOV_314
+3.8 5.6|The password is incorrect.
+6.3 8.4|You may enter it once more.
+22.0 25.5|This program will be forcibly terminated.
+33.2 35.4|The password is incorrect.
+36.0 38.1|You may enter it once more.
+51.8 55.3|This program will be forcibly terminated.
